@@ -1,0 +1,962 @@
+entity_id,symbol,name,share_class,security_type,exchange,currency
+us:a,A,Agilent Technologies,,common,NYSE,USD
+us:aa,AA,Alcoa,,common,NYSE,USD
+us:aal,AAL,American Airlines Group,,common,NASDAQ,USD
+us:aap,AAP,Advance Auto Parts,,common,NYSE,USD
+us:aapl,AAPL,Apple Inc.,,common,NASDAQ,USD
+us:abbv,ABBV,AbbVie,,common,NYSE,USD
+us:abk,ABK,Ambac Financial,,common,,USD
+us:abmd,ABMD,Abiomed,,common,,USD
+us:abnb,ABNB,Airbnb,Class A,common,NASDAQ,USD
+us:abs,ABS,Albertsons,,common,,USD
+us:abt,ABT,Abbott Laboratories,,common,NYSE,USD
+us:acas,ACAS,American Capital,,common,,USD
+us:ace,ACE,Chubb,,common,,USD
+us:acgl,ACGL,Arch Capital Group,,common,NASDAQ,USD
+us:acn,ACN,Accenture,,common,NYSE,USD
+us:allergan-plc,ACT,Actavis,,common,,USD
+us:adbe,ADBE,Adobe Inc.,,common,NASDAQ,USD
+us:adct,ADCT,ADC Telecommunications,,common,NYSE,USD
+us:adi,ADI,Analog Devices,,common,NASDAQ,USD
+us:adm,ADM,Archer Daniels Midland,,common,NYSE,USD
+us:adp,ADP,Automatic Data Processing,,common,NASDAQ,USD
+us:adsk,ADSK,Autodesk,,common,NASDAQ,USD
+us:adt,ADT,ADT,,common,NYSE,USD
+us:aee,AEE,Ameren,,common,NYSE,USD
+us:aeos,AEOS,American Eagle Outfitters,,common,,USD
+us:aep,AEP,American Electric Power,,common,NASDAQ,USD
+us:aes,AES,AES Corporation,,common,NYSE,USD
+us:aet,AET,Aetna,,common,,USD
+us:afl,AFL,Aflac,,common,NYSE,USD
+us:allergan-inc,AGN,Allergan Inc.,,common,,USD
+us:allergan-plc,AGN,Allergan plc,,common,,USD
+us:aig,AIG,American International Group,,common,NYSE,USD
+us:aiv,AIV,Apartment Investment & Management,,common,NYSE,USD
+us:aiz,AIZ,Assurant,,common,NYSE,USD
+us:ajg,AJG,Arthur J. Gallagher & Co.,,common,NYSE,USD
+us:akam,AKAM,Akamai Technologies,,common,NASDAQ,USD
+us:aks,AKS,AK Steel,,common,,USD
+us:alab,ALAB,"Astera Labs, Inc.",,common,NASDAQ,USD
+us:alb,ALB,Albemarle Corporation,,common,NYSE,USD
+us:ald,ALD,AlliedSignal Incorporated,,common,,USD
+us:algn,ALGN,Align Technology,,common,NASDAQ,USD
+us:alk,ALK,Alaska Air Group,,common,NYSE,USD
+us:all,ALL,Allstate,,common,NYSE,USD
+us:alle,ALLE,Allegion,,common,NYSE,USD
+us:alny,ALNY,"Alnylam Pharmaceuticals, Inc.",,common,NASDAQ,USD
+us:altr,ALTR,Altera,,common,,USD
+us:alxn,ALXN,Alexion Pharmaceuticals,,common,,USD
+us:amat,AMAT,Applied Materials,,common,NASDAQ,USD
+us:amcr,AMCR,Amcor,,common,NYSE,USD
+us:amd,AMD,Advanced Micro Devices,,common,NASDAQ,USD
+us:ame,AME,Ametek,,common,NYSE,USD
+us:amg,AMG,Affiliated Managers Group,,common,NYSE,USD
+us:amgn,AMGN,Amgen,,common,NASDAQ,USD
+us:amln,AMLN,Amylin Pharmaceuticals,,common,,USD
+us:amp,AMP,Ameriprise Financial,,common,NYSE,USD
+us:amt,AMT,American Tower,,common,NYSE,USD
+us:amtm,AMTM,Amentum,,common,NYSE,USD
+us:amzn,AMZN,Amazon,,common,NASDAQ,USD
+us:amoco,AN,Amoco,,common,,USD
+us:autonation,AN,AutoNation,,common,NYSE,USD
+us:andv,ANDV,Andeavor,,common,,USD
+us:anet,ANET,Arista Networks,,common,NYSE,USD
+us:anf,ANF,Abercrombie & Fitch,,common,NYSE,USD
+us:anr,ANR,Alpha Natural Resources,,common,,USD
+us:anss,ANSS,Ansys,,common,,USD
+us:aon,AON,Aon plc,,common,NYSE,USD
+us:aos,AOS,A. O. Smith,,common,NYSE,USD
+us:apa,APA,APA Corporation,,common,NASDAQ,USD
+us:apc,APC,Anadarko Petroleum,,common,,USD
+us:apcc,APCC,American Power Conversion,,common,,USD
+us:apd,APD,Air Products,,common,NYSE,USD
+us:aph,APH,Amphenol,,common,NYSE,USD
+us:apo,APO,Apollo Global Management,,common,NYSE,USD
+us:apol,APOL,Apollo Education Group,,common,,USD
+us:app,APP,AppLovin,Class A,common,NASDAQ,USD
+us:aptv,APTV,Aptiv,,common,NYSE,USD
+us:are,ARE,Alexandria Real Estate Equities,,common,NYSE,USD
+us:ares,ARES,Ares Management,,common,NYSE,USD
+us:arg,ARG,Airgas,,common,,USD
+us:arm,ARM,Arm Holdings,,ads,NASDAQ,USD
+us:arnc,ARNC,Arconic,,common,,USD
+us:asml,ASML,ASML Holding,,ny_registry,NASDAQ,USD
+us:ati,ATI,Allegheny Technologies,,common,,USD
+us:ato,ATO,Atmos Energy,,common,NYSE,USD
+us:atvi,ATVI,Activision Blizzard,,common,,USD
+us:av,AV,Avaya,,common,,USD
+us:avb,AVB,AvalonBay Communities,,common,,USD
+us:avgo,AVGO,Broadcom,,common,NASDAQ,USD
+us:avp,AVP,Avon Products,,common,,USD
+us:avy,AVY,Avery Dennison,,common,NYSE,USD
+us:awk,AWK,American Water Works,,common,NYSE,USD
+us:axon,AXON,Axon Enterprise,,common,NASDAQ,USD
+us:axp,AXP,American Express,,common,NYSE,USD
+us:aye,AYE,Allegheny Energy,,common,,USD
+us:ayi,AYI,Acuity Brands,,common,NYSE,USD
+us:azn,AZN,AstraZeneca,,common,NYSE,USD
+us:azo,AZO,AutoZone,,common,NYSE,USD
+us:ba,BA,Boeing,,common,NYSE,USD
+us:bac,BAC,Bank of America,,common,NYSE,USD
+us:ball,BALL,Ball Corporation,,common,NYSE,USD
+us:liberty-braves,BATRA,Liberty Braves,Series A,common,NASDAQ,USD
+us:liberty-braves,BATRK,Liberty Braves,Series C,common,NASDAQ,USD
+us:bax,BAX,Baxter International,,common,NYSE,USD
+us:bbby,BBBY,Bed Bath & Beyond,,common,,USD
+us:bbwi,BBWI,"Bath & Body Works, Inc.",,common,NYSE,USD
+us:bby,BBY,Best Buy,,common,NYSE,USD
+us:bc,BC,Brunswick,,common,NYSE,USD
+us:bcr,BCR,CR Bard,,common,,USD
+us:bdx,BDX,Becton Dickinson,,common,NYSE,USD
+us:be,BE,Bloom Energy,,common,NYSE,USD
+us:beam,BEAM,Suntory Global Spirits,,common,,USD
+us:beas,BEAS,BEA Systems,,common,,USD
+us:ben,BEN,Franklin Resources,,common,NYSE,USD
+us:bf-b,BF.B,Brown-Forman,Class B,common,NYSE,USD
+us:bfh,BFH,Bread Financial,,common,NYSE,USD
+us:bg,BG,Bunge Global,,common,NYSE,USD
+us:bhf,BHF,Brighthouse Financial,,common,NASDAQ,USD
+us:bkr,BHI,Baker Hughes,,common,,USD
+us:bidu,BIDU,"Baidu.com, Inc.",,common,NASDAQ,USD
+us:big,BIG,Big Lots,,common,,USD
+us:biib,BIIB,Biogen,,common,NASDAQ,USD
+us:bio,BIO,Bio-Rad Laboratories,,common,NYSE,USD
+us:bjs,BJS,BJ Services,,common,,USD
+us:bkng,BKNG,Booking Holdings,,common,NASDAQ,USD
+us:bkr,BKR,Baker Hughes,Class A,common,NASDAQ,USD
+us:bldr,BLDR,Builders FirstSource,,common,NYSE,USD
+us:blk,BLK,BlackRock,,common,NYSE,USD
+us:bmc,BMC,BMC Software,,common,,USD
+us:bmet,BMET,Biomet,,common,,USD
+us:bmrn,BMRN,BioMarin Pharmaceutical,,common,NASDAQ,USD
+us:bms,BMS,Bemis,,common,,USD
+us:bmy,BMY,Bristol Myers Squibb,,common,NYSE,USD
+us:bny,BNY,BNY,,common,NYSE,USD
+us:br,BR,Broadridge Financial Solutions,,common,NYSE,USD
+us:brcm,BRCM,Broadcom Corporation,,common,,USD
+us:brk-b,BRK.B,Berkshire Hathaway,Class B,common,NYSE,USD
+us:bro,BRO,Brown & Brown,,common,NYSE,USD
+us:bs,BS,Bethlehem Steel,,common,,USD
+us:bsx,BSX,Boston Scientific,,common,NYSE,USD
+us:btu,BTU,Peabody Energy,,common,NYSE,USD
+us:bud,BUD,Anheuser Busch,,common,NYSE,USD
+us:bwa,BWA,BorgWarner,,common,NYSE,USD
+us:bx,BX,Blackstone Inc.,,common,NYSE,USD
+us:bxlt,BXLT,Baxalta,,common,,USD
+us:bxp,BXP,"BXP, Inc.",,common,NYSE,USD
+us:c,C,Citigroup,,common,NYSE,USD
+us:ca,CA,CA Technologies,,common,,USD
+us:cag,CAG,Conagra Brands,,common,NYSE,USD
+us:cah,CAH,Cardinal Health,,common,NYSE,USD
+us:cam,CAM,Cameron International,,common,,USD
+us:carr,CARR,Carrier Global,,common,NYSE,USD
+us:casy,CASY,Casey's,,common,NASDAQ,USD
+us:cat,CAT,Caterpillar Inc.,,common,NYSE,USD
+us:cb,CB,Chubb Limited,,common,NYSE,USD
+us:cbe,CBE,Cooper Industries,,common,,USD
+us:cboe,CBOE,Cboe Global Markets,,common,CBOE,USD
+us:cbre,CBRE,CBRE Group,,common,NYSE,USD
+us:cce,CCE,Coca-Cola Enterprises,,common,,USD
+us:ccep,CCEP,Coca-Cola Europacific Partners,,ordinary,NASDAQ,USD
+us:cci,CCI,Crown Castle,,common,NYSE,USD
+us:cck,CCK,Crown Holdings,,common,NYSE,USD
+us:ccl,CCL,Carnival,,common,NYSE,USD
+us:ccr,CCR,Countrywide Credit Industries,,common,,USD
+us:cdns,CDNS,Cadence Design Systems,,common,NASDAQ,USD
+us:cdw,CDW,CDW Corporation,,common,NASDAQ,USD
+us:cdw,CDWC,CDW Corporation,,common,,USD
+us:ce,CE,Celanese,,common,NYSE,USD
+us:ceg,CEG,Constellation Energy,,common,NASDAQ,USD
+us:celg,CELG,Celgene,,common,,USD
+us:ceph,CEPH,Cephalon,,common,,USD
+us:cern,CERN,Cerner,,common,,USD
+us:cf,CF,CF Industries,,common,NYSE,USD
+us:cfc,CFC,Countrywide Financial Corp,,common,,USD
+us:cfg,CFG,Citizens Financial Group,,common,NYSE,USD
+us:cfn,CFN,Carefusion,,common,,USD
+us:chd,CHD,Church & Dwight,,common,NYSE,USD
+us:chk,CHK,Chesapeake Energy,,common,,USD
+us:chkp,CHKP,Check Point,,common,NASDAQ,USD
+us:chrw,CHRW,C.H. Robinson,,common,NASDAQ,USD
+us:chtr,CHTR,Charter Communications,Class A,common,NASDAQ,USD
+us:ci,CI,Cigna,,common,NYSE,USD
+us:cien,CIEN,Ciena,,common,NYSE,USD
+us:cinf,CINF,Cincinnati Financial,,common,NASDAQ,USD
+us:ckfr,CKFR,CheckFree Corporation,,common,,USD
+us:cl,CL,Colgate-Palmolive,,common,NYSE,USD
+us:clf,CLF,Cliffs Natural Resources,,common,NYSE,USD
+us:clx,CLX,Clorox,,common,NYSE,USD
+us:cma,CMA,Comerica,,common,,USD
+us:comcast,CMCSA,Comcast,Class A,common,NASDAQ,USD
+us:comcast,CMCSK,Comcast,Class K,common,,USD
+us:cme,CME,CME Group,,common,NASDAQ,USD
+us:cmg,CMG,Chipotle Mexican Grill,,common,NYSE,USD
+us:cmi,CMI,Cummins,,common,NYSE,USD
+us:cms,CMS,CMS Energy,,common,NYSE,USD
+us:cmvt,CMVT,Comverse Technology,,common,,USD
+us:cnc,CNC,Centene Corporation,,common,NYSE,USD
+us:cnp,CNP,CenterPoint Energy,,common,NYSE,USD
+us:cnx,CNX,Consol Energy,,common,,USD
+us:cof,COF,Capital One,,common,NYSE,USD
+us:cohr,COHR,Coherent Corp.,,common,NYSE,USD
+us:coin,COIN,Coinbase,,common,NASDAQ,USD
+us:col,COL,Rockwell Collins,,common,,USD
+us:coo,COO,The Cooper Companies,,common,NASDAQ,USD
+us:cop,COP,ConocoPhillips,,common,NYSE,USD
+us:cor,COR,Cencora,,common,NYSE,USD
+us:cost,COST,Costco,,common,NASDAQ,USD
+us:coty,COTY,Coty,,common,NYSE,USD
+us:cov,COV,Covidien,,common,,USD
+us:cpay,CPAY,Corpay,,common,NYSE,USD
+us:cpb,CPB,The Campbell's Company,,common,NASDAQ,USD
+us:cpgx,CPGX,Columbia Pipeline Group,,common,,USD
+us:cpri,CPRI,Capri Holdings,,common,NYSE,USD
+us:cprt,CPRT,Copart,,common,NASDAQ,USD
+us:cpt,CPT,Camden Property Trust,,common,NYSE,USD
+us:cpwr,CPWR,Compuware,,common,,USD
+us:crh,CRH,CRH plc,,common,NYSE,USD
+us:crl,CRL,Charles River Laboratories,,common,NYSE,USD
+us:crm,CRM,Salesforce,,common,NYSE,USD
+us:crwd,CRWD,CrowdStrike,Class A,common,NASDAQ,USD
+us:crwv,CRWV,"CoreWeave, Inc.",,common,NASDAQ,USD
+us:csc,CSC,Computer Sciences Corporation,,common,,USD
+us:csco,CSCO,Cisco,,common,NASDAQ,USD
+us:csgp,CSGP,CoStar Group,,common,NASDAQ,USD
+us:csra,CSRA,CSRA,,common,,USD
+us:csx,CSX,CSX Corporation,,common,NASDAQ,USD
+us:ctas,CTAS,Cintas,,common,NASDAQ,USD
+us:ctlt,CTLT,Catalent,,common,,USD
+us:ctra,CTRA,Coterra,,common,,USD
+us:ctrx,CTRX,Catamaran Corporation,,common,,USD
+us:ctsh,CTSH,Cognizant,Class A,common,NASDAQ,USD
+us:ctva,CTVA,Corteva,,common,NYSE,USD
+us:ctx,CTX,Centex Corp.,,common,,USD
+us:ctxs,CTXS,Citrix Systems,,common,,USD
+us:cvc,CVC,Cablevision,,common,,USD
+us:cvg,CVG,Convergys,,common,,USD
+us:cvh,CVH,Coventry Health Care,,common,,USD
+us:cvna,CVNA,Carvana,,common,NYSE,USD
+us:cvs,CVS,CVS Health,,common,NYSE,USD
+us:cvx,CVX,Chevron Corporation,,common,NYSE,USD
+us:cxo,CXO,Concho Resources,,common,,USD
+us:czr,CZR,Caesars Entertainment,,common,NASDAQ,USD
+us:d,D,Dominion Energy,,common,NYSE,USD
+us:dal,DAL,Delta Air Lines,,common,NYSE,USD
+us:dash,DASH,DoorDash,Class A,common,NASDAQ,USD
+us:day,DAY,Dayforce,,common,,USD
+us:dd,DD,DuPont,,common,NYSE,USD
+us:ddog,DDOG,Datadog,Class A,common,NASDAQ,USD
+us:de,DE,Deere & Company,,common,NYSE,USD
+us:deck,DECK,Deckers Brands,,common,NYSE,USD
+us:dell,DELL,Dell Technologies,,common,NYSE,USD
+us:df,DF,Dean Foods,,common,,USD
+us:dfs,DFS,Discover Financial,,common,,USD
+us:dg,DG,Dollar General,,common,NYSE,USD
+us:dgx,DGX,Quest Diagnostics,,common,NYSE,USD
+us:dhi,DHI,D. R. Horton,,common,NYSE,USD
+us:dhr,DHR,Danaher Corporation,,common,NYSE,USD
+us:dis,DIS,The Walt Disney Company,,common,NYSE,USD
+us:discovery,DISCA,Discovery Communications,Class A,common,,USD
+us:discovery,DISCK,Discovery Communications,Series C,common,,USD
+us:dish,DISH,Dish Network,,common,,USD
+us:dj,DJ,Dow Jones,,common,,USD
+us:dlr,DLR,Digital Realty,,common,NYSE,USD
+us:dltr,DLTR,Dollar Tree,,common,NASDAQ,USD
+us:dnb,DNB,Dun & Bradstreet,,common,,USD
+us:dnr,DNR,Denbury Resources,,common,,USD
+us:do,DO,Diamond Offshore Drilling,,common,,USD
+us:doc,DOC,Healthpeak Properties,,common,NYSE,USD
+us:docu,DOCU,DocuSign,,common,NASDAQ,USD
+us:dov,DOV,Dover Corporation,,common,NYSE,USD
+us:dow,DOW,Dow Inc.,,common,NYSE,USD
+us:dps,DPS,Dr Pepper Snapple Group,,common,,USD
+us:dpz,DPZ,Domino's,,common,NASDAQ,USD
+us:dre,DRE,Duke Realty Corp,,common,,USD
+us:dri,DRI,Darden Restaurants,,common,NYSE,USD
+us:dte,DTE,DTE Energy,,common,NYSE,USD
+us:dtv,DTV,DirecTV,,common,,USD
+us:duk,DUK,Duke Energy,,common,NYSE,USD
+us:dv,DV,DeVry,,common,,USD
+us:dva,DVA,DaVita,,common,NYSE,USD
+us:dvn,DVN,Devon Energy,,common,NYSE,USD
+us:dxc,DXC,DXC Technology,,common,NYSE,USD
+us:dxcm,DXCM,Dexcom,,common,NASDAQ,USD
+us:dyn,DYN,Dynegy,,common,,USD
+us:ea,EA,Electronic Arts,,common,,USD
+us:ebay,EBAY,eBay Inc.,,common,NASDAQ,USD
+us:echo,ECHO,EchoStar,,common,NASDAQ,USD
+us:ecl,ECL,Ecolab,,common,NYSE,USD
+us:ed,ED,Consolidated Edison,,common,NYSE,USD
+us:efx,EFX,Equifax,,common,NYSE,USD
+us:eg,EG,Everest Group,,common,NYSE,USD
+us:eix,EIX,Edison International,,common,NYSE,USD
+us:ek,EK,Eastman Kodak,,common,,USD
+us:el,EL,The Estée Lauder Companies,,common,NYSE,USD
+us:elv,ELV,Elevance Health,,common,NYSE,USD
+us:emc,EMC,EMC Corporation,,common,,USD
+us:eme,EME,Emcor,,common,NYSE,USD
+us:emn,EMN,Eastman Chemical Co.,,common,NYSE,USD
+us:emr,EMR,Emerson Electric,,common,NYSE,USD
+us:endp,ENDP,Endo International,,common,,USD
+us:enph,ENPH,Enphase Energy,,common,NASDAQ,USD
+us:eog,EOG,EOG Resources,,common,NYSE,USD
+us:ep,EP,El Paso Corporation,,common,,USD
+us:epam,EPAM,EPAM Systems,,common,NYSE,USD
+us:eqix,EQIX,Equinix,,common,NASDAQ,USD
+us:eqr,EQR,Equity Residential,,common,NYSE,USD
+us:eqt,EQT,EQT Corporation,,common,NYSE,USD
+us:eric,ERIC,LM Ericsson,,common,NASDAQ,USD
+us:erie,ERIE,Erie Indemnity,,common,NASDAQ,USD
+us:es,ES,Eversource Energy,,common,NYSE,USD
+us:esrx,ESRX,Express Scripts,,common,,USD
+us:ess,ESS,Essex Property Trust,,common,NYSE,USD
+us:esv,ESV,Ensco,,common,,USD
+us:etfc,ETFC,E-Trade,,common,,USD
+us:etn,ETN,Eaton Corporation,,common,NYSE,USD
+us:etr,ETR,Entergy,,common,NYSE,USD
+us:etsy,ETSY,Etsy,,common,NYSE,USD
+us:evhc,EVHC,Envision Healthcare,,common,,USD
+us:evrg,EVRG,Evergy,,common,NASDAQ,USD
+us:ew,EW,Edwards Lifesciences,,common,NYSE,USD
+us:exc,EXC,Exelon,,common,NASDAQ,USD
+us:exe,EXE,Expand Energy,,common,NASDAQ,USD
+us:expd,EXPD,Expeditors International,,common,NYSE,USD
+us:expe,EXPE,Expedia Group,,common,NASDAQ,USD
+us:exr,EXR,Extra Space Storage,,common,NYSE,USD
+us:f,F,Ford Motor Company,,common,NYSE,USD
+us:fang,FANG,Diamondback Energy,,common,NASDAQ,USD
+us:fast,FAST,Fastenal,,common,NASDAQ,USD
+us:fbin,FBIN,Fortune Brands Innovations,,common,NYSE,USD
+us:fcx,FCX,Freeport-McMoRan,,common,NYSE,USD
+us:fdc,FDC,First Data,,common,,USD
+us:fdo,FDO,Family Dollar,,common,,USD
+us:fds,FDS,FactSet,,common,NYSE,USD
+us:fdx,FDX,FedEx,,common,NYSE,USD
+us:fdxf,FDXF,FedEx Freight,,common,NYSE,USD
+us:fe,FE,FirstEnergy,,common,NYSE,USD
+us:fer,FER,Ferrovial,,ordinary,NASDAQ,USD
+us:ferg,FERG,Ferguson Enterprises,,common,NYSE,USD
+us:ffiv,FFIV,"F5, Inc.",,common,NASDAQ,USD
+us:fhi,FHI,Federated Hermes,,common,NYSE,USD
+us:fhn,FHN,First Horizon,,common,NYSE,USD
+us:fico,FICO,Fair Isaac,,common,NYSE,USD
+us:fis,FIS,Fidelity National Information Services,,common,NYSE,USD
+us:fisv,FISV,Fiserv,,common,NASDAQ,USD
+us:fitb,FITB,Fifth Third Bancorp,,common,NYSE,USD
+us:fix,FIX,Comfort Systems USA,,common,NYSE,USD
+us:fl,FL,Foot Locker,,common,,USD
+us:flex,FLEX,Flex,,common,NASDAQ,USD
+us:flir,FLIR,FLIR Systems,,common,,USD
+us:flr,FLR,Fluor Corporation,,common,NYSE,USD
+us:fls,FLS,Flowserve,,common,NYSE,USD
+us:fmc,FMC,FMC Corporation,,common,NYSE,USD
+us:fmcn,FMCN,Focus Media,,common,,USD
+us:fnm,FNM,Fannie Mae,,common,,USD
+us:fosl,FOSL,Fossil,,common,NASDAQ,USD
+us:fox,FOX,Fox Corporation,Class B,common,NASDAQ,USD
+us:fox,FOXA,Fox Corporation,Class A,common,NASDAQ,USD
+us:frc,FRC,First Republic Bank,,common,,USD
+us:fre,FRE,Freddie Mac,,common,,USD
+us:frt,FRT,Federal Realty Investment Trust,,common,NYSE,USD
+us:frx,FRX,Forest Laboratories,,common,,USD
+us:fslr,FSLR,First Solar,,common,NASDAQ,USD
+us:fsr,FSR,Firstar,,common,,USD
+us:fti,FTI,FMC Technologies,,common,,USD
+us:ftnt,FTNT,Fortinet,,common,NASDAQ,USD
+us:ftr,FTR,Frontier Communications,,common,,USD
+us:ftv,FTV,Fortive,,common,NYSE,USD
+us:fwlt,FWLT,Foster Wheeler,,common,,USD
+us:gap,GAP,Gap Inc.,,common,NYSE,USD
+us:gas,GAS,AGL Resources,,common,,USD
+us:gd,GD,General Dynamics,,common,NYSE,USD
+us:gddy,GDDY,GoDaddy,,common,NYSE,USD
+us:ge,GE,GE Aerospace,,common,NYSE,USD
+us:gehc,GEHC,GE HealthCare,,common,NASDAQ,USD
+us:gen,GEN,Gen Digital,,common,NASDAQ,USD
+us:genz,GENZ,Genzyme,,common,,USD
+us:gev,GEV,GE Vernova,,common,NYSE,USD
+us:gfs,GFS,GlobalFoundries,,common,NASDAQ,USD
+us:ggp,GGP,General Growth Properties,,common,,USD
+us:ghc,GHC,Graham Holdings,,common,NYSE,USD
+us:gild,GILD,Gilead Sciences,,common,NASDAQ,USD
+us:gis,GIS,General Mills,,common,NYSE,USD
+us:gl,GL,Globe Life,,common,NYSE,USD
+us:glk,GLK,Great Lakes Chemical,,common,,USD
+us:glw,GLW,Corning Inc.,,common,NYSE,USD
+us:gm,GM,General Motors,,common,NASDAQ,USD
+us:gmcr,GMCR,Keurig Green Mountain,,common,,USD
+us:gme,GME,GameStop,,common,NYSE,USD
+us:gnrc,GNRC,Generac,,common,NYSE,USD
+us:gnw,GNW,Genworth Financial,,common,NYSE,USD
+us:gold,GOLD,Randgold Resources,,common,,USD
+us:alphabet,GOOG,Alphabet Inc.,Class C,common,NASDAQ,USD
+us:alphabet,GOOGL,Alphabet Inc.,Class A,common,NASDAQ,USD
+us:gpc,GPC,Genuine Parts Company,,common,NYSE,USD
+us:gpn,GPN,Global Payments,,common,NYSE,USD
+us:gr,GR,Goodrich Corporation,,common,,USD
+us:gra,GRA,WR Grace,,common,,USD
+us:grmn,GRMN,Garmin,,common,NYSE,USD
+us:grn,GRN,General Re,,common,,USD
+us:gs,GS,Goldman Sachs,,common,NYSE,USD
+us:gt,GT,The Goodyear Tire & Rubber Company,,common,NASDAQ,USD
+us:gww,GWW,W. W. Grainger,,common,NYSE,USD
+us:hal,HAL,Halliburton,,common,NYSE,USD
+us:har,HAR,Harman International,,common,,USD
+us:has,HAS,Hasbro,,common,NASDAQ,USD
+us:hban,HBAN,Huntington Bancshares,,common,NASDAQ,USD
+us:hbi,HBI,Hanesbrands,,common,,USD
+us:hca,HCA,HCA Healthcare,,common,NYSE,USD
+us:hcbk,HCBK,Hudson City Bancorp,,common,,USD
+us:hd,HD,The Home Depot,,common,NYSE,USD
+us:hes,HES,Hess Corporation,,common,,USD
+us:hfc,HFC,HollyFrontier,,common,,USD
+us:hig,HIG,The Hartford,,common,NYSE,USD
+us:hii,HII,Huntington Ingalls Industries,,common,NYSE,USD
+us:hlt,HLT,Hilton Worldwide,,common,NASDAQ,USD
+us:hnz,HNZ,Heinz,,common,,USD
+us:hog,HOG,Harley-Davidson,,common,NYSE,USD
+us:holx,HOLX,Hologic,,common,,USD
+us:hon,HON,Honeywell Technologies Inc.,,common,NASDAQ,USD
+us:hona,HONA,Honeywell Aerospace,,common,NASDAQ,USD
+us:hood,HOOD,Robinhood Markets,,common,NASDAQ,USD
+us:hot,HOT,Starwood,,common,,USD
+us:hp,HP,Helmerich & Payne,,common,NYSE,USD
+us:hpe,HPE,Hewlett Packard Enterprise,,common,NYSE,USD
+us:hph,HPH,Harnischfeger Industries,,common,,USD
+us:hpq,HPQ,HP Inc.,,common,NYSE,USD
+us:hrb,HRB,H&R Block,,common,NYSE,USD
+us:hrl,HRL,Hormel Foods,,common,NYSE,USD
+us:hsic,HSIC,Henry Schein,,common,NASDAQ,USD
+us:hsp,HSP,Hospira,,common,,USD
+us:hst,HST,Host Hotels & Resorts,,common,NASDAQ,USD
+us:hsy,HSY,The Hershey Company,,common,NYSE,USD
+us:hubb,HUBB,Hubbell Incorporated,,common,NYSE,USD
+us:hum,HUM,Humana,,common,NYSE,USD
+us:hwm,HWM,Howmet Aerospace,,common,NYSE,USD
+us:iaci,IACI,IAC/InterActiveCorp,,common,,USD
+us:ibkr,IBKR,Interactive Brokers,,common,NASDAQ,USD
+us:ibm,IBM,IBM,,common,NYSE,USD
+us:ice,ICE,Intercontinental Exchange,,common,NYSE,USD
+us:idxx,IDXX,Idexx Laboratories,,common,NASDAQ,USD
+us:iex,IEX,IDEX Corporation,,common,NYSE,USD
+us:iff,IFF,International Flavors & Fragrances,,common,NYSE,USD
+us:igt,IGT,International Game Technology,,common,,USD
+us:ilmn,ILMN,Illumina,,common,NASDAQ,USD
+us:incy,INCY,Incyte,,common,NASDAQ,USD
+us:info,INFO,IHS Markit,,common,,USD
+us:infy,INFY,Infosys,,common,NYSE,USD
+us:insm,INSM,Insmed Incorporated,,common,NASDAQ,USD
+us:intc,INTC,Intel,,common,NASDAQ,USD
+us:intu,INTU,Intuit,,common,NASDAQ,USD
+us:invh,INVH,Invitation Homes,,common,NYSE,USD
+us:ip,IP,International Paper,,common,NYSE,USD
+us:ipg,IPG,Interpublic Group,,common,,USD
+us:ipgp,IPGP,IPG Photonics,,common,NASDAQ,USD
+us:iqv,IQV,IQVIA,,common,NYSE,USD
+us:ir,IR,Ingersoll Rand,,common,NYSE,USD
+us:irm,IRM,Iron Mountain,,common,NYSE,USD
+us:isrg,ISRG,Intuitive Surgical,,common,NASDAQ,USD
+us:it,IT,Gartner,,common,NYSE,USD
+us:itt,ITT,ITT,,common,NYSE,USD
+us:itw,ITW,Illinois Tool Works,,common,NYSE,USD
+us:ivz,IVZ,Invesco,,common,NYSE,USD
+us:j,J,Jacobs Solutions,,common,NYSE,USD
+us:java,JAVA,Sun Microsystems,,common,,USD
+us:jbht,JBHT,J.B. Hunt,,common,NASDAQ,USD
+us:jbl,JBL,Jabil,,common,NYSE,USD
+us:jci,JCI,Johnson Controls,,common,NYSE,USD
+us:jcp,JCP,JCPenney,,common,,USD
+us:jd,JD,JD.com,,common,NASDAQ,USD
+us:jdsu,JDSU,JDS Uniphase,,common,,USD
+us:jef,JEF,Jefferies Financial Group,,common,NYSE,USD
+us:jkhy,JKHY,Jack Henry & Associates,,common,NASDAQ,USD
+us:jnj,JNJ,Johnson & Johnson,,common,NYSE,USD
+us:jnpr,JNPR,Juniper Networks,,common,,USD
+us:jns,JNS,Janus Capital Group,,common,,USD
+us:jny,JNY,Jones Apparel Group,,common,,USD
+us:joy,JOY,Joy Global,,common,,USD
+us:jpm,JPM,JPMorgan Chase,,common,NYSE,USD
+us:jwn,JWN,Nordstrom,,common,,USD
+us:k,K,Kellanova,,common,,USD
+us:kbh,KBH,KB Home,,common,NYSE,USD
+us:kdp,KDP,Keurig Dr Pepper,,common,NASDAQ,USD
+us:key,KEY,KeyCorp,,common,NYSE,USD
+us:keys,KEYS,Keysight Technologies,,common,NYSE,USD
+us:kg,KG,King Pharmaceuticals,,common,,USD
+us:khc,KHC,Kraft Heinz,,common,NYSE,USD
+us:kim,KIM,Kimco Realty,,common,NYSE,USD
+us:kkr,KKR,KKR & Co.,,common,NYSE,USD
+us:klac,KLAC,KLA Corporation,,common,NASDAQ,USD
+us:kmb,KMB,Kimberly-Clark,,common,NASDAQ,USD
+us:kmi,KMI,Kinder Morgan,,common,NYSE,USD
+us:kmx,KMX,CarMax,,common,NYSE,USD
+us:ko,KO,The Coca-Cola Company,,common,NYSE,USD
+us:kr,KR,Kroger,,common,NYSE,USD
+us:krft,KRFT,Kraft Foods,,common,,USD
+us:kse,KSE,KeySpan,,common,,USD
+us:kss,KSS,Kohl's,,common,NYSE,USD
+us:ksu,KSU,Kansas City Southern,,common,,USD
+us:kvue,KVUE,Kenvue,,common,NYSE,USD
+us:l,L,Loews Corporation,,common,NYSE,USD
+us:lamr,LAMR,Lamar Advertising Company,,common,NASDAQ,USD
+us:liberty-global,LBTYA,Liberty Global,Class A,common,NASDAQ,USD
+us:liberty-global,LBTYK,Liberty Global,Class C,common,NASDAQ,USD
+us:lcid,LCID,Lucid Group,,common,NASDAQ,USD
+us:ldos,LDOS,Leidos,,common,NYSE,USD
+us:ldw,LDW,Laidlaw,,common,,USD
+us:leap,LEAP,Leap Wireless International,,common,,USD
+us:leg,LEG,Leggett & Platt,,common,,USD
+us:leh,LEH,Lehman Brothers,,common,,USD
+us:len,LEN,Lennar,,common,NYSE,USD
+us:lh,LH,Labcorp,,common,NYSE,USD
+us:lhx,LHX,L3Harris,,common,NYSE,USD
+us:life,LIFE,Life Technologies,,common,,USD
+us:lii,LII,Lennox International,,common,NYSE,USD
+us:liberty-latin-america,LILA,Liberty Latin America,Class A,common,NASDAQ,USD
+us:liberty-latin-america,LILAK,Liberty Latin America,Class C,common,NASDAQ,USD
+us:lin,LIN,Linde,,ordinary,NASDAQ,USD
+us:lite,LITE,Lumentum,,common,NASDAQ,USD
+us:lkq,LKQ,LKQ Corporation,,common,NASDAQ,USD
+us:lll,LLL,L3 Technologies,,common,,USD
+us:lltc,LLTC,Linear Technology,,common,,USD
+us:lly,LLY,Lilly (Eli),,common,NYSE,USD
+us:lm,LM,Legg Mason,,common,,USD
+us:liberty-media,LMCA,Liberty Media,Series A,common,,USD
+us:liberty-media,LMCK,Liberty Media,Series C,common,,USD
+us:lmt,LMT,Lockheed Martin,,common,NYSE,USD
+us:lnc,LNC,Lincoln National Corporation,,common,NYSE,USD
+us:lnt,LNT,Alliant Energy,,common,NASDAQ,USD
+us:lo,LO,Lorillard Tobacco Company,,common,,USD
+us:logi,LOGI,Logitech,,common,NASDAQ,USD
+us:low,LOW,Lowe's,,common,NYSE,USD
+us:lrcx,LRCX,Lam Research,,common,NASDAQ,USD
+us:lsi,LSI,LSI Corporation,,common,,USD
+us:lulu,LULU,Lululemon Athletica,,common,NASDAQ,USD
+us:lumn,LUMN,Lumen Technologies,,common,NASDAQ,USD
+us:luv,LUV,Southwest Airlines,,common,NYSE,USD
+us:lvlt,LVLT,Level 3 Communications,,common,,USD
+us:lvs,LVS,Las Vegas Sands,,common,NYSE,USD
+us:lw,LW,Lamb Weston,,common,NYSE,USD
+us:lxk,LXK,Lexmark,,common,,USD
+us:lyb,LYB,LyondellBasell,,common,NYSE,USD
+us:lyv,LYV,Live Nation Entertainment,,common,NYSE,USD
+us:m,M,Macy's,,common,NYSE,USD
+us:ma,MA,Mastercard,,common,NYSE,USD
+us:maa,MAA,Mid-America Apartment Communities,,common,NYSE,USD
+us:mac,MAC,Macerich,,common,NYSE,USD
+us:mar,MAR,Marriott International,Class A,common,NASDAQ,USD
+us:mas,MAS,Masco,,common,NYSE,USD
+us:mat,MAT,Mattel,,common,NASDAQ,USD
+us:mbc,MBC,MasterBrand,,common,NYSE,USD
+us:mbi,MBI,MBIA,,common,NYSE,USD
+us:mcd,MCD,McDonald's,,common,NYSE,USD
+us:mchp,MCHP,Microchip Technology,,common,NASDAQ,USD
+us:mck,MCK,McKesson Corporation,,common,NYSE,USD
+us:mco,MCO,Moody's Corporation,,common,NYSE,USD
+us:mdb,MDB,MongoDB,,common,NASDAQ,USD
+us:mdlz,MDLZ,Mondelez International,Class A,common,NASDAQ,USD
+us:mdp,MDP,Meredith Corp,,common,,USD
+us:mdt,MDT,Medtronic,,common,NYSE,USD
+us:medi,MEDI,MedImmune,,common,,USD
+us:mee,MEE,Massey Energy,,common,,USD
+us:meli,MELI,"MercadoLibre, Inc.",,common,NASDAQ,USD
+us:met,MET,MetLife,,common,NYSE,USD
+us:meta,META,Meta Platforms,Class A,common,NASDAQ,USD
+us:mfe,MFE,McAfee,,common,,USD
+us:mgm,MGM,MGM Resorts,,common,NYSE,USD
+us:mhk,MHK,Mohawk Industries,,common,NYSE,USD
+us:mhs,MHS,Medco Health Solutions,,common,,USD
+us:mi,MI,Marshall & Ilsley,,common,,USD
+us:micc,MICC,Millicom International Cellular,,common,,USD
+us:mil,MIL,Millipore,,common,,USD
+us:mjn,MJN,Mead Johnson Nutrition,,common,,USD
+us:mkc,MKC,McCormick & Company,,common,NYSE,USD
+us:mktx,MKTX,MarketAxess,,common,NASDAQ,USD
+us:mlm,MLM,Martin Marietta Materials,,common,NYSE,USD
+us:mmi,MMI,Motorola Mobility,,common,,USD
+us:mmm,MMM,3M,,common,NYSE,USD
+us:mnk,MNK,Mallinckrodt,,common,,USD
+us:mnst,MNST,Monster Beverage,,common,NASDAQ,USD
+us:mo,MO,Altria,,common,NYSE,USD
+us:moh,MOH,Molina Healthcare,,common,NYSE,USD
+us:molx,MOLX,Molex,,common,,USD
+us:mon,MON,Monsanto,,common,,USD
+us:mos,MOS,The Mosaic Company,,common,NYSE,USD
+us:mpc,MPC,Marathon Petroleum,,common,NYSE,USD
+us:mpwr,MPWR,Monolithic Power Systems,,common,NASDAQ,USD
+us:mrk,MRK,Merck & Co.,,common,NYSE,USD
+us:mrna,MRNA,Moderna,,common,NASDAQ,USD
+us:mro,MRO,Marathon Oil,,common,,USD
+us:mrsh,MRSH,Marsh McLennan,,common,NYSE,USD
+us:mrvl,MRVL,Marvell Technology,,common,NASDAQ,USD
+us:ms,MS,Morgan Stanley,,common,NYSE,USD
+us:msci,MSCI,MSCI Inc.,,common,NYSE,USD
+us:msft,MSFT,Microsoft,,common,NASDAQ,USD
+us:msi,MSI,Motorola Solutions,,common,NYSE,USD
+us:mstr,MSTR,Strategy Inc.,Class A,common,NASDAQ,USD
+us:mtb,MTB,M&T Bank,,common,NYSE,USD
+us:mtch,MTCH,Match Group,,common,NASDAQ,USD
+us:mtd,MTD,Mettler Toledo,,common,NYSE,USD
+us:mu,MU,Micron Technology,,common,NASDAQ,USD
+us:mur,MUR,Murphy Oil,,common,NYSE,USD
+us:mww,MWW,Monster Worldwide,,common,,USD
+us:mxim,MXIM,Maxim Integrated,,common,,USD
+us:navi,NAVI,Navient,,common,NASDAQ,USD
+us:nbis,NBIS,Nebius Group N.V.,,common,NASDAQ,USD
+us:nbl,NBL,Noble Energy,,common,,USD
+us:nbr,NBR,Nabors Industries,,common,NYSE,USD
+us:ncc,NCC,National City,,common,,USD
+us:nclh,NCLH,Norwegian Cruise Line Holdings,,common,NYSE,USD
+us:ndaq,NDAQ,"Nasdaq, Inc.",,common,NASDAQ,USD
+us:ndsn,NDSN,Nordson Corporation,,common,NASDAQ,USD
+us:ne,NE,Noble Corporation,,common,NYSE,USD
+us:nee,NEE,NextEra Energy,,common,NYSE,USD
+us:nem,NEM,Newmont,,common,NYSE,USD
+us:nflx,NFLX,Netflix,,common,NASDAQ,USD
+us:nfx,NFX,Newfield Exploration,,common,,USD
+us:ni,NI,NiSource,,common,NYSE,USD
+us:nihd,NIHD,NII Holdings,,common,,USD
+us:nke,NKE,"Nike, Inc.",,common,NYSE,USD
+us:nktr,NKTR,Nektar Therapeutics,,common,NASDAQ,USD
+us:nlsn,NLSN,Nielsen Holdings,,common,,USD
+us:nlti,NLTI,NTL Incorporated,,common,,USD
+us:noc,NOC,Northrop Grumman,,common,NYSE,USD
+us:nov,NOV,Nov,,common,NYSE,USD
+us:novl,NOVL,Novell,,common,,USD
+us:now,NOW,ServiceNow,,common,NYSE,USD
+us:nrg,NRG,NRG Energy,,common,NYSE,USD
+us:nsc,NSC,Norfolk Southern,,common,NYSE,USD
+us:nsm,NSM,National Semiconductor,,common,,USD
+us:ntap,NTAP,NetApp,,common,NASDAQ,USD
+us:ntes,NTES,NetEase,,common,NASDAQ,USD
+us:ntrs,NTRS,Northern Trust,,common,NASDAQ,USD
+us:nuan,NUAN,Nuance Communications,,common,,USD
+us:nue,NUE,Nucor,,common,NYSE,USD
+us:nvda,NVDA,Nvidia,,common,NASDAQ,USD
+us:nvls,NVLS,Novellus Systems,,common,,USD
+us:nvr,NVR,"NVR, Inc.",,common,NYSE,USD
+us:nwl,NWL,Newell Brands,,common,NASDAQ,USD
+us:news-corp,NWS,News Corp,Class B,common,NASDAQ,USD
+us:news-corp,NWSA,News Corp,Class A,common,NASDAQ,USD
+us:nxpi,NXPI,NXP Semiconductors,,common,NASDAQ,USD
+us:nyt,NYT,The New York Times Company,,common,NYSE,USD
+us:nyx,NYX,NYSE Euronext,,common,,USD
+us:o,O,Realty Income,,common,NYSE,USD
+us:odfl,ODFL,Old Dominion,,common,NASDAQ,USD
+us:odp,ODP,Office Depot,,common,,USD
+us:ogn,OGN,Organon & Co.,,common,NYSE,USD
+us:oi,OI,Owens-Illinois,,common,,USD
+us:oke,OKE,Oneok,,common,NYSE,USD
+us:okta,OKTA,Okta,,common,NASDAQ,USD
+us:omc,OMC,Omnicom Group,,common,NYSE,USD
+us:omx,OMX,OfficeMax,,common,,USD
+us:on,ON,ON Semiconductor,,common,NASDAQ,USD
+us:orcl,ORCL,Oracle Corporation,,common,NYSE,USD
+us:orly,ORLY,O'Reilly Automotive,,common,NASDAQ,USD
+us:otis,OTIS,Otis Worldwide,,common,NYSE,USD
+us:oxy,OXY,Occidental Petroleum,,common,NYSE,USD
+us:p,P,Everpure,,common,NYSE,USD
+us:panw,PANW,Palo Alto Networks,,common,NASDAQ,USD
+us:payc,PAYC,Paycom,,common,NYSE,USD
+us:payx,PAYX,Paychex,,common,NASDAQ,USD
+us:pbct,PBCT,People's United Financial,,common,,USD
+us:pbi,PBI,Pitney Bowes,,common,NYSE,USD
+us:pcar,PCAR,Paccar,,common,NASDAQ,USD
+us:pcg,PCG,PG&E Corporation,,common,NYSE,USD
+us:pcl,PCL,Plum Creek Timber,,common,,USD
+us:pcp,PCP,Precision Castparts Corporation,,common,,USD
+us:pcs,PCS,MetroPCS,,common,,USD
+us:pdco,PDCO,Patterson Companies,,common,,USD
+us:pdd,PDD,PDD Holdings,,ads,NASDAQ,USD
+us:peg,PEG,Public Service Enterprise Group,,common,NYSE,USD
+us:penn,PENN,Penn National Gaming,,common,NASDAQ,USD
+us:pep,PEP,PepsiCo,,common,NASDAQ,USD
+us:petm,PETM,PetSmart,,common,,USD
+us:pfe,PFE,Pfizer,,common,NYSE,USD
+us:pfg,PFG,Principal Financial Group,,common,NASDAQ,USD
+us:pg,PG,Procter & Gamble,,common,NYSE,USD
+us:pgn,PGN,Progress Energy,,common,,USD
+us:pgr,PGR,Progressive Corporation,,common,NYSE,USD
+us:ph,PH,Parker Hannifin,,common,NYSE,USD
+us:phm,PHM,PulteGroup,,common,NYSE,USD
+us:pkg,PKG,Packaging Corporation of America,,common,NYSE,USD
+us:pld,PLD,Prologis,,common,NYSE,USD
+us:pll,PLL,Pall Corporation,,common,,USD
+us:pltr,PLTR,Palantir Technologies,Class A,common,NASDAQ,USD
+us:pm,PM,Philip Morris International,,common,NYSE,USD
+us:pnc,PNC,PNC Financial Services,,common,NYSE,USD
+us:pnr,PNR,Pentair,,common,NYSE,USD
+us:pnw,PNW,Pinnacle West Capital,,common,NYSE,USD
+us:podd,PODD,Insulet Corporation,,common,NASDAQ,USD
+us:pom,POM,Pepco Holdings,,common,,USD
+us:pool,POOL,Pool Corporation,,common,NASDAQ,USD
+us:ppdi,PPDI,Pharmaceutical Product Development,,common,,USD
+us:ppg,PPG,PPG Industries,,common,NYSE,USD
+us:ppl,PPL,PPL Corporation,,common,NYSE,USD
+us:prgo,PRGO,Perrigo,,common,NYSE,USD
+us:pru,PRU,Prudential Financial,,common,NYSE,USD
+us:psa,PSA,Public Storage,,common,NYSE,USD
+us:psx,PSX,Phillips 66,,common,NYSE,USD
+us:ptc,PTC,PTC Inc.,,common,NASDAQ,USD
+us:pten,PTEN,Patterson-UTI Energy,,common,NASDAQ,USD
+us:pton,PTON,Peloton,,common,NASDAQ,USD
+us:ptv,PTV,Pactiv,,common,,USD
+us:pvh,PVH,PVH,,common,NYSE,USD
+us:pwr,PWR,Quanta Services,,common,NYSE,USD
+us:pxd,PXD,Pioneer Natural Resources,,common,,USD
+us:pypl,PYPL,PayPal,,common,NASDAQ,USD
+us:qnity,Q,Qnity Electronics,,common,NYSE,USD
+us:qwest,Q,Qwest Communications,,common,,USD
+us:qcom,QCOM,Qualcomm,,common,NASDAQ,USD
+us:qep,QEP,QEP Resources,,common,,USD
+us:qgen,QGEN,Qiagen,,common,NYSE,USD
+us:qrtea,QRTEA,Qurate Retail,,common,,USD
+us:qrvo,QRVO,Qorvo,,common,,USD
+us:qtrn,QTRN,Quintiles Transnational,,common,,USD
+us:r,R,Ryder System,,common,NYSE,USD
+us:rad,RAD,Rite Aid,,common,,USD
+us:rai,RAI,Reynolds American,,common,,USD
+us:rcl,RCL,Royal Caribbean Group,,common,NYSE,USD
+us:rdc,RDC,Rowan Companies,,common,,USD
+us:rddt,RDDT,Reddit,,common,NYSE,USD
+us:reg,REG,Regency Centers,,common,NASDAQ,USD
+us:regn,REGN,Regeneron Pharmaceuticals,,common,NASDAQ,USD
+us:rf,RF,Regions Financial Corporation,,common,NYSE,USD
+us:rhi,RHI,Robert Half,,common,NYSE,USD
+us:rht,RHT,Red Hat,,common,,USD
+us:rig,RIG,Transocean,,common,NYSE,USD
+us:rimm,RIMM,Research in Motion,,common,,USD
+us:rivn,RIVN,Rivian Automotive,,common,NASDAQ,USD
+us:rjf,RJF,Raymond James Financial,,common,NYSE,USD
+us:rklb,RKLB,Rocket Lab Corporation,,common,NASDAQ,USD
+us:rl,RL,Ralph Lauren Corporation,,common,NYSE,USD
+us:rmd,RMD,ResMed,,common,NYSE,USD
+us:rok,ROK,Rockwell Automation,,common,NYSE,USD
+us:rol,ROL,"Rollins, Inc.",,common,NYSE,USD
+us:rop,ROP,Roper Technologies,,common,NASDAQ,USD
+us:rost,ROST,Ross Stores,,common,NASDAQ,USD
+us:rrc,RRC,Range Resources,,common,NYSE,USD
+us:rrd,RRD,RR Donnelley,,common,,USD
+us:rsg,RSG,Republic Services,,common,NYSE,USD
+us:rsh,RSH,RadioShack,,common,,USD
+us:rtn,RTN,Raytheon Company,,common,,USD
+us:rtx,RTX,RTX Corporation,,common,NYSE,USD
+us:rvty,RVTY,Revvity,,common,NYSE,USD
+us:rx,RX,IMS Health,,common,,USD
+us:ryaay,RYAAY,Ryanair,,common,NASDAQ,USD
+us:sears,S,Sears Roebuck & Company,,common,,USD
+us:sprint,S,Sprint Nextel,,common,,USD
+us:saic,SAI,SAIC,,common,,USD
+us:sunamerica,SAI,SunAmerica,,common,,USD
+us:sbac,SBAC,SBA Communications,,common,NASDAQ,USD
+us:att,SBC,SBC Communications,,common,,USD
+us:sbl,SBL,Symbol Technologies,,common,,USD
+us:sbny,SBNY,Signature Bank,,common,,USD
+us:sbux,SBUX,Starbucks,,common,NASDAQ,USD
+us:scg,SCG,SCANA,,common,,USD
+us:schw,SCHW,Charles Schwab Corporation,,common,NYSE,USD
+us:se,SE,Spectra Energy,,common,,USD
+us:sedg,SEDG,SolarEdge,,common,NASDAQ,USD
+us:see,SEE,Sealed Air,,common,,USD
+us:sepr,SEPR,Sepracor,,common,,USD
+us:sgen,SGEN,Seattle Genetics,,common,,USD
+us:sgp,SGP,Schering-Plough,,common,,USD
+us:shld,SHLD,Sears Holdings,,common,,USD
+us:shop,SHOP,Shopify,Class A,common,NASDAQ,USD
+us:shpg,SHPG,Shire PLC,,common,,USD
+us:shw,SHW,Sherwin-Williams,,common,NYSE,USD
+us:sial,SIAL,Sigma-Aldrich,,common,,USD
+us:sig,SIG,Signet Jewelers,,common,NYSE,USD
+us:sii,SII,Smith International,,common,,USD
+us:siri,SIRI,Sirius XM Radio,,common,,USD
+us:sivb,SIVB,SVB Financial Group,,common,,USD
+us:sjm,SJM,The J.M. Smucker Company,,common,NYSE,USD
+us:skyd,SKYD,Skydance Corporation,,common,NYSE,USD
+us:slb,SLB,Schlumberger,,common,NYSE,USD
+us:sle,SLE,Sara Lee Corporation,,common,,USD
+us:slg,SLG,SL Green Realty,,common,NYSE,USD
+us:slm,SLM,SLM Corporation,,common,NASDAQ,USD
+us:slr,SLR,Solectron,,common,,USD
+us:smci,SMCI,Supermicro,,common,NASDAQ,USD
+us:sms,SMS,Shared Medical Systems,,common,,USD
+us:sna,SNA,Snap-on,,common,NYSE,USD
+us:sndk,SNDK,Sandisk,,common,NASDAQ,USD
+us:sni,SNI,Scripps Networks Interactive,,common,,USD
+us:snps,SNPS,Synopsys,,common,NASDAQ,USD
+us:so,SO,Southern Company,,common,NYSE,USD
+us:sols,SOLS,Solstice Advanced Materials,,common,NASDAQ,USD
+us:solv,SOLV,Solventum,,common,NYSE,USD
+us:spcx,SPCX,Space Exploration Technologies Corporation,,common,NASDAQ,USD
+us:spg,SPG,Simon Property Group,,common,NYSE,USD
+us:spgi,SPGI,S&P Global,,common,NYSE,USD
+us:splk,SPLK,Splunk,,common,,USD
+us:spls,SPLS,Staples,,common,,USD
+us:srcl,SRCL,Stericycle,,common,,USD
+us:sre,SRE,Sempra,,common,NYSE,USD
+us:ste,STE,Steris,,common,NYSE,USD
+us:sti,STI,SunTrust Banks,,common,,USD
+us:stj,STJ,St Jude Medical,,common,,USD
+us:stld,STLD,Steel Dynamics,,common,NASDAQ,USD
+us:str,STR,Questar,,common,,USD
+us:strza,STRZA,Starz,,common,,USD
+us:stt,STT,State Street Corporation,,common,NYSE,USD
+us:stx,STX,Seagate Technology,,ordinary,NASDAQ,USD
+us:stz,STZ,Constellation Brands,,common,NYSE,USD
+us:sun,SUN,Sunoco,,common,,USD
+us:svu,SVU,Supervalu,,common,,USD
+us:sw,SW,Smurfit Westrock,,common,NYSE,USD
+us:swk,SWK,Stanley Black & Decker,,common,NYSE,USD
+us:swks,SWKS,Skyworks Solutions,,common,NASDAQ,USD
+us:swn,SWN,Southwestern Energy,,common,,USD
+us:swy,SWY,Safeway,,common,,USD
+us:syf,SYF,Synchrony Financial,,common,NYSE,USD
+us:syk,SYK,Stryker Corporation,,common,NYSE,USD
+us:syy,SYY,Sysco,,common,NYSE,USD
+us:att,T,AT&T,,common,NYSE,USD
+us:att-corp,T,AT&T Corp.,,common,,USD
+us:tap,TAP,Molson Coors Beverage Company,,common,NYSE,USD
+us:21st-century-fox,TCFCA,21st Century Fox,Class A,common,,USD
+us:21st-century-fox,TCFCB,21st Century Fox,Class B,common,,USD
+us:tcom,TCOM,Trip.com,,common,NASDAQ,USD
+us:tdc,TDC,Teradata,,common,NYSE,USD
+us:tdg,TDG,TransDigm Group,,common,NYSE,USD
+us:tdy,TDY,Teledyne Technologies,,common,NYSE,USD
+us:te,TE,TECO Energy,,common,,USD
+us:team,TEAM,Atlassian,,common,NASDAQ,USD
+us:tech,TECH,Bio-Techne,,common,NASDAQ,USD
+us:teg,TEG,Integrys Energy Group,,common,,USD
+us:tel,TEL,TE Connectivity,,common,NYSE,USD
+us:ter,TER,Teradyne,,common,NASDAQ,USD
+us:teva,TEVA,Teva Pharmaceutical Industries,,common,NYSE,USD
+us:tfc,TFC,Truist Financial,,common,NYSE,USD
+us:tfx,TFX,Teleflex,,common,NYSE,USD
+us:tgna,TGNA,Tegna,,common,,USD
+us:tgt,TGT,Target Corporation,,common,NYSE,USD
+us:thc,THC,Tenet Healthcare,,common,NYSE,USD
+us:tie,TIE,Titanium Metals,,common,,USD
+us:tif,TIF,Tiffany & Co,,common,,USD
+us:tjx,TJX,TJX Companies,,common,NYSE,USD
+us:tko,TKO,TKO Group Holdings,,common,NYSE,USD
+us:tlab,TLAB,Tellabs,,common,,USD
+us:tmc,TMC,Times Mirror,,common,,USD
+us:tmo,TMO,Thermo Fisher Scientific,,common,NYSE,USD
+us:tmus,TMUS,T-Mobile US,,common,NASDAQ,USD
+us:tpl,TPL,Texas Pacific Land Corporation,,common,NYSE,USD
+us:tpr,TPR,"Tapestry, Inc.",,common,NYSE,USD
+us:trb,TRB,Tribune Media,,common,,USD
+us:trgp,TRGP,Targa Resources,,common,NYSE,USD
+us:tri,TRI,Thomson Reuters,,common,NASDAQ,USD
+us:trip,TRIP,TripAdvisor,,common,NASDAQ,USD
+us:trmb,TRMB,Trimble Inc.,,common,NASDAQ,USD
+us:trow,TROW,T. Rowe Price,,common,NASDAQ,USD
+us:travelers,TRV,The Travelers Companies,,common,NYSE,USD
+us:travelers-inc,TRV,Travelers Inc.,,common,NYSE,USD
+us:tsco,TSCO,Tractor Supply,,common,NASDAQ,USD
+us:tsg,TSG,Sabre Corporation,,common,,USD
+us:tsla,TSLA,"Tesla, Inc.",,common,NASDAQ,USD
+us:tsn,TSN,Tyson Foods,,common,NYSE,USD
+us:tss,TSS,TSYS,,common,,USD
+us:tt,TT,Trane Technologies,,common,NYSE,USD
+us:ttd,TTD,The Trade Desk,,common,NASDAQ,USD
+us:ttwo,TTWO,Take-Two Interactive,,common,NASDAQ,USD
+us:twc,TWC,Time Warner Cable,,common,,USD
+us:twlo,TWLO,Twilio,,common,NYSE,USD
+us:twtr,TWTR,Twitter,,common,,USD
+us:twx,TWX,Time Warner,,common,,USD
+us:tx,TX,Texaco Incorporated,,common,,USD
+us:txn,TXN,Texas Instruments,,common,NASDAQ,USD
+us:txt,TXT,Textron,,common,NYSE,USD
+us:tyc,TYC,Tyco International,,common,,USD
+us:tyl,TYL,Tyler Technologies,,common,NYSE,USD
+us:under-armour,UA,Under Armour,Class C,common,NYSE,USD
+us:under-armour,UAA,Under Armour,Class A,common,NYSE,USD
+us:ual,UAL,United Airlines Holdings,,common,NASDAQ,USD
+us:uaua,UAUA,UAL Corporation,,common,,USD
+us:uber,UBER,Uber,,common,NYSE,USD
+us:ucc,UCC,Union Carbide Corporation,,common,,USD
+us:udr,UDR,"UDR, Inc.",,common,NYSE,USD
+us:uhs,UHS,Universal Health Services,,common,NYSE,USD
+us:ulta,ULTA,Ulta Beauty,,common,NASDAQ,USD
+us:unh,UNH,UnitedHealth Group,,common,NYSE,USD
+us:unm,UNM,Unum,,common,NYSE,USD
+us:unp,UNP,Union Pacific Corporation,,common,NYSE,USD
+us:ups,UPS,United Parcel Service,,common,NYSE,USD
+us:urbn,URBN,Urban Outfitters,,common,NASDAQ,USD
+us:uri,URI,United Rentals,,common,NYSE,USD
+us:usb,USB,U.S. Bancorp,,common,NYSE,USD
+us:usl,USL,USLife,,common,,USD
+us:v,V,Visa Inc.,,common,NYSE,USD
+us:var,VAR,Varian Medical Systems,,common,,USD
+us:veev,VEEV,Veeva Systems,,common,NYSE,USD
+us:vfc,VFC,VF Corporation,,common,,USD
+us:viab,VIAB,Viacom,,common,,USD
+us:vici,VICI,Vici Properties,,common,NYSE,USD
+us:vip,VIP,VimpelCom,,common,,USD
+us:vlo,VLO,Valero Energy,,common,NYSE,USD
+us:vlto,VLTO,Veralto,,common,NYSE,USD
+us:vmc,VMC,Vulcan Materials Company,,common,NYSE,USD
+us:vmed,VMED,Virgin Media,,common,,USD
+us:vno,VNO,Vornado Realty Trust,,common,NYSE,USD
+us:vnt,VNT,Vontier,,common,NYSE,USD
+us:vod,VOD,Vodafone,,common,NASDAQ,USD
+us:vrsk,VRSK,Verisk Analytics,,common,NASDAQ,USD
+us:vrsn,VRSN,Verisign,,common,NASDAQ,USD
+us:vrt,VRT,Vertiv,,common,NYSE,USD
+us:vrtx,VRTX,Vertex Pharmaceuticals,,common,NASDAQ,USD
+us:vsnt,VSNT,Versant,,common,NASDAQ,USD
+us:vst,VST,Vistra Corp.,,common,NYSE,USD
+us:vtr,VTR,Ventas,,common,NYSE,USD
+us:vtrs,VTRS,Viatris,,common,NASDAQ,USD
+us:vylr,VYLR,Vylor,,common,NYSE,USD
+us:vyx,VYX,NCR Voyix,,common,NYSE,USD
+us:vz,VZ,Verizon,,common,NYSE,USD
+us:wab,WAB,Wabtec,,common,NYSE,USD
+us:wat,WAT,Waters Corporation,,common,NYSE,USD
+us:wb,WB,Wachovia Bank,,common,,USD
+us:wba,WBA,Walgreens Boots Alliance,,common,,USD
+us:wbd,WBD,Warner Bros. Discovery,Series A,common,,USD
+us:wcg,WCG,WellCare,,common,,USD
+us:wcrx,WCRX,Warner Chilcott,,common,,USD
+us:wday,WDAY,"Workday, Inc.",Class A,common,NASDAQ,USD
+us:wdc,WDC,Western Digital,,common,NASDAQ,USD
+us:wec,WEC,WEC Energy Group,,common,NYSE,USD
+us:well,WELL,Welltower,,common,NYSE,USD
+us:wfc,WFC,Wells Fargo,,common,NYSE,USD
+us:wfm,WFM,Whole Foods Market,,common,,USD
+us:wfr,WFR,MEMC Electronic Materials,,common,,USD
+us:whr,WHR,Whirlpool Corporation,,common,NYSE,USD
+us:win,WIN,Windstream Communications,,common,,USD
+us:wm,WM,Waste Management,,common,NYSE,USD
+us:wmb,WMB,Williams Companies,,common,NYSE,USD
+us:wmt,WMT,Walmart,,common,NASDAQ,USD
+us:wpx,WPX,WPX Energy,,common,,USD
+us:wrb,WRB,W. R. Berkley Corporation,,common,NYSE,USD
+us:wsm,WSM,"Williams-Sonoma, Inc.",,common,NYSE,USD
+us:wst,WST,West Pharmaceutical Services,,common,NYSE,USD
+us:wtw,WTW,Willis Towers Watson,,common,NASDAQ,USD
+us:wu,WU,Western Union,,common,NYSE,USD
+us:wx,WX,Westinghouse Electric Corporation,,common,,USD
+us:wy,WY,Weyerhaeuser,,common,NYSE,USD
+us:wyn,WYN,Wyndham Worldwide,,common,,USD
+us:wynn,WYNN,Wynn Resorts,,common,NASDAQ,USD
+us:x,X,United States Steel,,common,,USD
+us:xec,XEC,Cimarex Energy,,common,,USD
+us:xel,XEL,Xcel Energy,,common,NASDAQ,USD
+us:xl,XL,XL Group,,common,,USD
+us:xlnx,XLNX,Xilinx,,common,,USD
+us:xmsr,XMSR,XM Satellite Radio,,common,,USD
+us:xom,XOM,ExxonMobil,,common,NYSE,USD
+us:xray,XRAY,Dentsply Sirona,,common,NASDAQ,USD
+us:xrx,XRX,Xerox,,common,NASDAQ,USD
+us:xto,XTO,XTO Energy,,common,,USD
+us:xyl,XYL,Xylem Inc.,,common,NYSE,USD
+us:xyz,XYZ,"Block, Inc.",,common,NYSE,USD
+us:yhoo,YHOO,Yahoo!,,common,,USD
+us:yum,YUM,Yum! Brands,,common,NYSE,USD
+us:z,Z,F. W. Woolworth Company,,common,,USD
+us:zbh,ZBH,Zimmer Biomet,,common,NYSE,USD
+us:zbra,ZBRA,Zebra Technologies,,common,NASDAQ,USD
+us:zion,ZION,Zions Bancorporation,,common,NASDAQ,USD
+us:zm,ZM,Zoom Video Communications,,common,NASDAQ,USD
+us:zs,ZS,"Zscaler, Inc.",,common,NASDAQ,USD
+us:zts,ZTS,Zoetis,,common,NYSE,USD

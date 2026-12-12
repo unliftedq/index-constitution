@@ -1,31 +1,31 @@
-﻿symbol,name,opt-in
-AAPL,Apple,2015-03-19
-AMGN,Amgen,2020-08-31
-AMZN,Amazon,2024-02-26
-AXP,American Express,1982-08-30
-BA,Boeing,1987-03-12
-CAT,Caterpillar,1991-05-06
-CRM,Salesforce,2020-08-31
-CSCO,Cisco,2009-06-08
-CVX,Chevron,2008-02-19
-DIS,Disney,1991-05-06
-GOOGL,Alphabet,2026-06-29
-GS,Goldman Sachs,2013-09-23
-HD,Home Depot,1999-11-01
-HON,Honeywell Technologies Inc.,2020-08-31
-IBM,IBM,1979-06-29
-JNJ,Johnson & Johnson,1997-03-17
-JPM,JPMorgan Chase,1991-05-06
-KO,Coca-Cola,1987-03-12
-MCD,McDonald's,1985-10-30
-MMM,3M,1976-08-09
-MRK,Merck,1979-06-29
-MSFT,Microsoft,1999-11-01
-NKE,Nike,2013-09-23
-NVDA,Nvidia,2024-11-08
-PG,Procter & Gamble,1932-05-26
-SHW,Sherwin-Williams,2024-11-08
-TRV,"Travelers Companies, Inc.",2009-06-08
-UNH,UnitedHealth Group,2012-09-24
-V,Visa,2013-09-23
-WMT,Walmart,1997-03-17
+entity_id,symbol,name,opt_in
+us:aapl,AAPL,Apple Inc.,2015-03-19
+us:amgn,AMGN,Amgen,2020-08-31
+us:amzn,AMZN,Amazon,2024-02-26
+us:axp,AXP,American Express,1982-08-30
+us:ba,BA,Boeing,1987-03-12
+us:cat,CAT,Caterpillar Inc.,1991-05-06
+us:crm,CRM,Salesforce,2020-08-31
+us:csco,CSCO,Cisco,2009-06-08
+us:cvx,CVX,Chevron Corporation,2008-02-19
+us:dis,DIS,The Walt Disney Company,1991-05-06
+us:alphabet,GOOGL,Alphabet Inc.,2026-06-29
+us:gs,GS,Goldman Sachs,2013-09-23
+us:hd,HD,The Home Depot,1999-11-01
+us:hon,HON,Honeywell Technologies Inc.,2020-08-31
+us:ibm,IBM,IBM,1979-06-29
+us:jnj,JNJ,Johnson & Johnson,1997-03-17
+us:jpm,JPM,JPMorgan Chase,1991-05-06
+us:ko,KO,The Coca-Cola Company,1987-03-12
+us:mcd,MCD,McDonald's,1985-10-30
+us:mmm,MMM,3M,1976-08-09
+us:mrk,MRK,Merck & Co.,1979-06-29
+us:msft,MSFT,Microsoft,1999-11-01
+us:nke,NKE,"Nike, Inc.",2013-09-23
+us:nvda,NVDA,Nvidia,2024-11-08
+us:pg,PG,Procter & Gamble,1932-05-26
+us:shw,SHW,Sherwin-Williams,2024-11-08
+us:travelers,TRV,The Travelers Companies,2009-06-08
+us:unh,UNH,UnitedHealth Group,2012-09-24
+us:v,V,Visa Inc.,2013-09-23
+us:wmt,WMT,Walmart,1997-03-17

@@ -1,0 +1,62 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-build:
+    name: Test & Build (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install package and dev dependencies
+        run: python -m pip install --upgrade pip && python -m pip install -e . pytest build twine
+
+      - name: Verify derived latest CSVs are in sync
+        run: python scripts/sync_data.py --check
+
+      - name: Run test suite
+        run: pytest -W error -q
+
+      - name: Build distributions
+        run: python -m build
+
+      - name: Check distributions
+        run: python -m twine check dist/*
+
+      - name: Smoke test installed wheel in isolated directory
+        run: |
+          python -m venv /tmp/wheel-smoke
+          /tmp/wheel-smoke/bin/pip install --no-deps dist/*.whl
+          /tmp/wheel-smoke/bin/pip install "pandas>=1.5"
+          cd /tmp
+          /tmp/wheel-smoke/bin/python -c "
+          import index_constitution as ic
+          assert ic.__version__ != '0.0.0+unknown'
+          assert len(ic.securities()) > 0
+          for idx in ic.INDICES:
+              info = ic.index_info(idx)
+              assert info['current_count'] > 0
+              assert info['unique_entities'] <= info['current_count']
+              assert len(ic.latest(idx, enrich=True)) == info['current_count']
+              assert len(ic.history(idx, enrich=True)) == info['history_rows']
+          assert len(ic.events()) > 0
+          "

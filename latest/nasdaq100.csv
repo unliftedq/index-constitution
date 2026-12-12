@@ -1,103 +1,103 @@
-﻿symbol,name,opt-in
-AAPL,Apple Inc.,2006-01-01
-ABNB,"Airbnb, Inc. Class A",2021-12-20
-ADBE,Adobe Inc.,2006-01-01
-ADI,"Analog Devices, Inc.",2012-12-24
-ADP,"Automatic Data Processing, Inc.",2008-12-22
-ADSK,"Autodesk, Inc.",2006-01-01
-AEP,"American Electric Power Company, Inc.",2020-12-21
-ALAB,"Astera Labs, Inc.",2026-06-22
-ALNY,"Alnylam Pharmaceuticals, Inc.",2025-12-22
-AMAT,"Applied Materials, Inc.",2006-01-01
-AMD,"Advanced Micro Devices, Inc.",2018-12-24
-AMGN,Amgen Inc.,2006-01-01
-AMZN,"Amazon.com, Inc.",2006-01-01
-APP,Applovin Corporation Class A,2024-11-18
-ARM,Arm Holdings plc American Depositary Shares,2024-06-24
-ASML,ASML Holding N.V. New York Registry Shares,2017-12-18
-AVGO,Broadcom Inc.,2011-12-19
-AXON,"Axon Enterprise, Inc.",2024-12-23
-BKNG,Booking Holdings Inc.,2009-10-29
-BKR,Baker Hughes Company Class A,2022-12-19
-CCEP,Coca-Cola Europacific Partners plc Ordinary Shares,2023-12-18
-CDNS,"Cadence Design Systems, Inc.",2017-12-18
-CEG,Constellation Energy Corporation,2022-02-02
-CMCSA,Comcast Corporation Class A,2006-01-01
-COST,Costco Wholesale Corporation,2006-01-01
-CPRT,"Copart, Inc. (DE)",2019-12-23
-CRWD,"CrowdStrike Holdings, Inc. Class A",2021-08-26
-CRWV,"CoreWeave, Inc.",2026-06-22
-CSCO,"Cisco Systems, Inc. (DE)",2006-01-01
-CSX,CSX Corporation,2016-02-16
-CTAS,Cintas Corporation,2016-12-19
-DASH,"DoorDash, Inc. Class A",2023-12-18
-DDOG,"Datadog, Inc. Class A",2021-12-20
-DXCM,"DexCom, Inc.",2020-04-20
-EXC,Exelon Corporation,2019-11-21
-FANG,"Diamondback Energy, Inc.",2022-12-19
-FAST,Fastenal Company,2006-01-01
-FER,Ferrovial SE Ordinary Shares,2025-12-22
-FTNT,"Fortinet, Inc.",2021-12-20
-GEHC,GE HealthCare Technologies Inc.,2023-06-07
-GILD,"Gilead Sciences, Inc.",2006-01-01
-GOOG,Alphabet Inc. Class C Capital Stock,2014-04-03
-GOOGL,Alphabet Inc. Class A,2006-01-01
-HON,Honeywell Technologies Inc.,2021-07-21
-HONA,Honeywell Aerospace,2026-06-29
-IDXX,"IDEXX Laboratories, Inc.",2017-03-20
-INTC,Intel Corporation,2006-01-01
-INTU,Intuit Inc.,2006-01-01
-ISRG,"Intuitive Surgical, Inc.",2006-01-01
-KDP,Keurig Dr Pepper Inc.,2020-10-19
-KHC,The Kraft Heinz Company,2015-07-02
-KLAC,KLA Corporation,2016-12-19
-LIN,Linde plc Ordinary Shares,2024-03-18
-LITE,Lumentum Holdings Inc.,2026-05-18
-LRCX,Lam Research Corporation,2014-12-22
-MAR,Marriott International Class A,2013-11-18
-MCHP,Microchip Technology Incorporated,2016-07-18
-MDLZ,"Mondelez International, Inc. Class A",2006-01-01
-MELI,"MercadoLibre, Inc.",2017-06-19
-META,"Meta Platforms, Inc. Class A",2012-12-12
-MNST,Monster Beverage Corporation,2006-01-01
-MPWR,"Monolithic Power Systems, Inc.",2025-12-22
-MRNA,Moderna,2026-10-09
-MRVL,"Marvell Technology, Inc.",2020-12-21
-MSFT,Microsoft Corporation,2006-01-01
-MSTR,Strategy Inc Class A,2024-12-23
-MU,"Micron Technology, Inc.",2010-12-20
-NBIS,Nebius Group N.V.,2026-06-22
-NFLX,"Netflix, Inc.",2013-06-06
-NVDA,NVIDIA Corporation,2006-01-01
-NXPI,NXP Semiconductors N.V.,2018-11-05
-ODFL,"Old Dominion Freight Line, Inc.",2022-01-24
-ORLY,"O'Reilly Automotive, Inc.",2008-12-22
-PANW,"Palo Alto Networks, Inc.",2021-12-20
-PAYX,"Paychex, Inc.",2006-01-01
-PCAR,PACCAR Inc.,2006-01-01
-PDD,PDD Holdings Inc. American Depositary Shares,2020-08-24
-PEP,"PepsiCo, Inc.",2018-07-23
-PLTR,Palantir Technologies Inc. Class A,2024-12-23
-PYPL,"PayPal Holdings, Inc.",2015-11-11
-QCOM,QUALCOMM Incorporated,2006-01-01
-REGN,"Regeneron Pharmaceuticals, Inc.",2012-12-24
-RKLB,Rocket Lab Corporation,2026-06-22
-ROP,"Roper Technologies, Inc.",2023-12-18
-ROST,"Ross Stores, Inc.",2008-12-22
-SBUX,Starbucks Corporation,2006-01-01
-SHOP,Shopify Inc. Class A Subordinate Voting Shares,2025-05-19
-SNDK,Sandisk Corporation,2026-04-20
-SNPS,"Synopsys, Inc.",2017-12-18
-SPCX,Space Exploration Technologies Corporation,2026-07-07
-STX,Seagate Technology Holdings PLC Ordinary Shares (Ireland),2025-12-22
-TER,"Teradyne, Inc.",2026-06-22
-TMUS,"T-Mobile US, Inc.",2015-12-21
-TRI,Thomson Reuters Corporation Common Shares,2025-07-28
-TSLA,"Tesla, Inc.",2013-07-15
-TTWO,"Take-Two Interactive Software, Inc.",2023-12-14
-TXN,Texas Instruments Incorporated,2012-04-23
-VRTX,Vertex Pharmaceuticals Incorporated,2006-01-01
-WDAY,"Workday, Inc. Class A",2017-12-18
-WDC,Western Digital Corporation,2025-12-22
-WMT,Walmart Inc.,2026-01-20
-XEL,Xcel Energy Inc.,2018-11-19
+entity_id,symbol,name,opt_in
+us:aapl,AAPL,Apple Inc.,2006-01-01
+us:abnb,ABNB,Airbnb,2021-12-20
+us:adbe,ADBE,Adobe Inc.,2006-01-01
+us:adi,ADI,Analog Devices,2012-12-24
+us:adp,ADP,Automatic Data Processing,2008-12-22
+us:adsk,ADSK,Autodesk,2006-01-01
+us:aep,AEP,American Electric Power,2020-12-21
+us:alab,ALAB,"Astera Labs, Inc.",2026-06-22
+us:alny,ALNY,"Alnylam Pharmaceuticals, Inc.",2025-12-22
+us:amat,AMAT,Applied Materials,2006-01-01
+us:amd,AMD,Advanced Micro Devices,2018-12-24
+us:amgn,AMGN,Amgen,2006-01-01
+us:amzn,AMZN,Amazon,2006-01-01
+us:app,APP,AppLovin,2024-11-18
+us:arm,ARM,Arm Holdings,2024-06-24
+us:asml,ASML,ASML Holding,2017-12-18
+us:avgo,AVGO,Broadcom,2011-12-19
+us:axon,AXON,Axon Enterprise,2024-12-23
+us:bkng,BKNG,Booking Holdings,2009-10-29
+us:bkr,BKR,Baker Hughes,2022-12-19
+us:ccep,CCEP,Coca-Cola Europacific Partners,2023-12-18
+us:cdns,CDNS,Cadence Design Systems,2017-12-18
+us:ceg,CEG,Constellation Energy,2022-02-02
+us:comcast,CMCSA,Comcast,2006-01-01
+us:cost,COST,Costco,2006-01-01
+us:cprt,CPRT,Copart,2019-12-23
+us:crwd,CRWD,CrowdStrike,2021-08-26
+us:crwv,CRWV,"CoreWeave, Inc.",2026-06-22
+us:csco,CSCO,Cisco,2006-01-01
+us:csx,CSX,CSX Corporation,2016-02-16
+us:ctas,CTAS,Cintas,2016-12-19
+us:dash,DASH,DoorDash,2023-12-18
+us:ddog,DDOG,Datadog,2021-12-20
+us:dxcm,DXCM,Dexcom,2020-04-20
+us:exc,EXC,Exelon,2019-11-21
+us:fang,FANG,Diamondback Energy,2022-12-19
+us:fast,FAST,Fastenal,2006-01-01
+us:fer,FER,Ferrovial,2025-12-22
+us:ftnt,FTNT,Fortinet,2021-12-20
+us:gehc,GEHC,GE HealthCare,2023-06-07
+us:gild,GILD,Gilead Sciences,2006-01-01
+us:alphabet,GOOG,Alphabet Inc.,2014-04-03
+us:alphabet,GOOGL,Alphabet Inc.,2006-01-01
+us:hon,HON,Honeywell Technologies Inc.,2021-07-21
+us:hona,HONA,Honeywell Aerospace,2026-06-29
+us:idxx,IDXX,Idexx Laboratories,2017-03-20
+us:intc,INTC,Intel,2006-01-01
+us:intu,INTU,Intuit,2006-01-01
+us:isrg,ISRG,Intuitive Surgical,2006-01-01
+us:kdp,KDP,Keurig Dr Pepper,2020-10-19
+us:khc,KHC,Kraft Heinz,2015-07-02
+us:klac,KLAC,KLA Corporation,2016-12-19
+us:lin,LIN,Linde,2024-03-18
+us:lite,LITE,Lumentum,2026-05-18
+us:lrcx,LRCX,Lam Research,2014-12-22
+us:mar,MAR,Marriott International,2013-11-18
+us:mchp,MCHP,Microchip Technology,2016-07-18
+us:mdlz,MDLZ,Mondelez International,2006-01-01
+us:meli,MELI,"MercadoLibre, Inc.",2017-06-19
+us:meta,META,Meta Platforms,2012-12-12
+us:mnst,MNST,Monster Beverage,2011-12-19
+us:mpwr,MPWR,Monolithic Power Systems,2025-12-22
+us:mrna,MRNA,Moderna,2026-10-09
+us:mrvl,MRVL,Marvell Technology,2020-12-21
+us:msft,MSFT,Microsoft,2006-01-01
+us:mstr,MSTR,Strategy Inc.,2024-12-23
+us:mu,MU,Micron Technology,2010-12-20
+us:nbis,NBIS,Nebius Group N.V.,2026-06-22
+us:nflx,NFLX,Netflix,2013-06-06
+us:nvda,NVDA,Nvidia,2006-01-01
+us:nxpi,NXPI,NXP Semiconductors,2018-11-05
+us:odfl,ODFL,Old Dominion,2022-01-24
+us:orly,ORLY,O'Reilly Automotive,2008-12-22
+us:panw,PANW,Palo Alto Networks,2021-12-20
+us:payx,PAYX,Paychex,2006-01-01
+us:pcar,PCAR,Paccar,2006-01-01
+us:pdd,PDD,PDD Holdings,2020-08-24
+us:pep,PEP,PepsiCo,2018-07-23
+us:pltr,PLTR,Palantir Technologies,2024-12-23
+us:pypl,PYPL,PayPal,2015-11-11
+us:qcom,QCOM,Qualcomm,2006-01-01
+us:regn,REGN,Regeneron Pharmaceuticals,2012-12-24
+us:rklb,RKLB,Rocket Lab Corporation,2026-06-22
+us:rop,ROP,Roper Technologies,2023-12-18
+us:rost,ROST,Ross Stores,2008-12-22
+us:sbux,SBUX,Starbucks,2006-01-01
+us:shop,SHOP,Shopify,2025-05-19
+us:sndk,SNDK,Sandisk,2026-04-20
+us:snps,SNPS,Synopsys,2017-12-18
+us:spcx,SPCX,Space Exploration Technologies Corporation,2026-07-07
+us:stx,STX,Seagate Technology,2025-12-22
+us:ter,TER,Teradyne,2026-06-22
+us:tmus,TMUS,T-Mobile US,2015-12-21
+us:tri,TRI,Thomson Reuters,2025-07-28
+us:tsla,TSLA,"Tesla, Inc.",2013-07-15
+us:ttwo,TTWO,Take-Two Interactive,2023-12-14
+us:txn,TXN,Texas Instruments,2012-04-23
+us:vrtx,VRTX,Vertex Pharmaceuticals,2006-01-01
+us:wday,WDAY,"Workday, Inc.",2017-12-18
+us:wdc,WDC,Western Digital,2025-12-22
+us:wmt,WMT,Walmart,2026-01-20
+us:xel,XEL,Xcel Energy,2018-11-19
