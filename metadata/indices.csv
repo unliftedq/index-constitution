@@ -1,0 +1,6 @@
+index,region,currency,inception_date,history_start_date,reliable_from,expected_count_min,expected_count_max,notes
+csi300,cn,CNY,2005-04-08,2005-04-08,2005-04-08,299,301,Full turnover since inception; count is 301 from 2006-08-12 to 2014-07-09 and exact 300 thereafter (299 on 2017-02-13).
+csi500,cn,CNY,2007-01-15,2007-01-15,2021-01-01,500,500,Complete semi-annual rebalances and strict CSI 300 exclusivity from 2021 onward; pre-2021 rows are partially backfilled to 2007-01-15.
+sp500,us,USD,1957-03-04,1957-03-04,2016-01-01,498,506,Complete constituent counts (500-505) from 2016 onward; pre-2015 history omits some historical removals.
+nasdaq100,us,USD,1985-01-31,2006-01-01,2020-01-01,100,103,Reliable constituent counts (100-103) from 2020 onward; 2006-2019 includes 2006-01-01 placeholder opt_in dates causing elevated counts (103-112).
+dow30,us,USD,1896-05-26,1907-11-07,1991-05-06,30,30,Exact 30 constituents on every date from 1991-05-06 onward; earlier history is partial.

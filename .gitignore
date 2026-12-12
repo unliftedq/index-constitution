@@ -11,5 +11,5 @@ build/
 .DS_Store
 uv.lock
 
-# Generated at build time from history/ and latest/ CSVs.
+# Packaged CSV copy inside wheel; never committed in source tree.
 src/index_constitution/_data/

@@ -1,79 +1,64 @@
-﻿symbol,name,opt-in,opt-out
-AA,Alcoa Inc.,1999-11-01,2013-09-23
-AA,Aluminum Company of America,1959-06-01,1999-11-01
-AAPL,Apple Inc.,2015-03-19,
-AIG,"American International Group, Inc.",2004-04-08,2008-09-22
-ALD,Allied-Signal Incorporated,1985-10-30,1997-03-17
-ALD,AlliedSignal Incorporated,1997-03-17,2003-01-27
-AMGN,Amgen Inc.,2020-08-31,
-AMZN,"Amazon.com, Inc.",2024-02-26,
-AXP,American Express Company,1982-08-30,
-BA,The Boeing Company,1987-03-12,
-BAC,Bank of America Corporation,2008-02-19,2013-09-23
-BS,Bethlehem Steel Corporation,1928-10-01,1997-03-17
-C,Citigroup Inc.,1999-11-01,2009-06-08
-CAT,Caterpillar Inc.,1991-05-06,
-CRM,"Salesforce, Inc.",2020-08-31,
-CSCO,"Cisco Systems, Inc.",2009-06-08,
-CVX,Chevron Corporation,1985-10-30,1999-11-01
-CVX,Chevron Corporation,2008-02-19,
-DD,E.I. du Pont de Nemours & Company,1935-11-20,2017-09-01
-DIS,The Walt Disney Company,1991-05-06,
-DOW,Dow Inc.,2019-04-02,2024-11-08
-DWDP,DowDuPont Inc.,2017-09-01,2019-04-02
-EK,Eastman Kodak Company,1930-07-18,2004-04-08
-GE,General Electric Company,1907-11-07,2018-06-26
-GM,General Motors Corporation,1925-08-31,2009-06-08
-GOOGL,Alphabet Inc. (Class A),2026-06-29,
-GS,"The Goldman Sachs Group, Inc.",2013-09-23,
-GT,Goodyear Tire and Rubber Company,1930-07-18,1999-11-01
-HD,"The Home Depot, Inc.",1999-11-01,
-HON,Honeywell Technologies Inc.,2003-01-27,2005-11-21
-HON,Honeywell Technologies Inc.,2005-11-21,2008-02-19
-HON,Honeywell Technologies Inc.,2020-08-31,
-HPQ,Hewlett-Packard Company,2002-05-06,2013-09-23
-HWP,Hewlett-Packard Company,1997-03-17,2002-05-06
-IBM,International Business Machines Corporation,1979-06-29,
-INTC,Intel Corporation,1999-11-01,2024-11-08
-IP,International Paper Company,1956-07-03,2004-04-08
-JNJ,Johnson & Johnson,1997-03-17,
-JPM,J.P. Morgan & Company,1991-05-06,2003-01-27
-JPM,JPMorgan Chase & Co.,2003-01-27,
-KFT,Kraft Foods Inc .,2008-09-22,2009-06-08
-KFT,Kraft Foods Inc.,2009-06-08,2012-09-24
-KO,The Coca-Cola Company,1987-03-12,
-MCD,McDonald's Corporation,1985-10-30,
-MMM,3M Company,2003-01-27,
-MMM,Minnesota Mining & Manufacturing Company,1976-08-09,2003-01-27
-MO,Altria Group Incorporated,2004-04-08,2008-02-19
-MO,"Altria Group, Incorporated",2003-01-27,2004-04-08
-MRK,"Merck & Co., Inc.",1979-06-29,
-MSFT,Microsoft Corporation,1999-11-01,
-NKE,"Nike, Inc.",2013-09-23,
-NVDA,Nvidia Corporation,2024-11-08,
-PFE,Pfizer Inc.,2004-04-08,2020-08-31
-PG,The Procter & Gamble Company,1932-05-26,
-PM,Philip Morris Companies Inc.,1985-10-30,2003-01-27
-RTX,Raytheon Technologies Corporation,2020-04-06,2020-08-31
-S,Sears Roebuck & Company,1924-01-22,1999-11-01
-SBC,SBC Communications Inc.,1999-11-01,2005-11-21
-SHW,The Sherwin-Williams Company,2024-11-08,
-T,AT&T Corporation,1991-05-06,2004-04-08
-T,AT&T Inc.,2005-11-21,2015-03-19
-TRV,"The Travelers Companies, Inc.",2009-06-08,
-TRV,Travelers Inc.,1997-03-17,1999-11-01
-TX,Texaco Incorporated,1959-06-01,1997-03-17
-UCC,Union Carbide Corporation,1928-10-01,1999-11-01
-UNH,UnitedHealth Group Inc.,2013-09-23,2018-06-26
-UNH,UnitedHealth Group Incorporated,2012-09-24,2013-09-23
-UNH,UnitedHealth Group Incorporated,2018-06-26,
-UTX,United Technologies Corporation,1976-08-09,2020-04-06
-V,Visa Inc.,2013-09-23,
-VZ,Verizon Communications Inc.,2004-04-08,2026-06-29
-WBA,"Walgreens Boots Alliance, Inc.",2018-06-26,2024-02-26
-WMT,"Wal-Mart Stores, Inc.",1997-03-17,2018-06-26
-WMT,Walmart Inc.,2018-06-26,
-WX,Westinghouse Electric Corporation,1928-10-01,1997-03-17
-XOM,Exxon Mobil Corporation,2003-01-27,2020-08-31
-XON,Exxon Corporation,1976-08-09,2003-01-27
-Z,F. W. Woolworth Company,1924-05-12,1997-03-17
+entity_id,symbol,opt_in,opt_out
+us:aa,AA,1959-06-01,2013-09-23
+us:aapl,AAPL,2015-03-19,
+us:aig,AIG,2004-04-08,2008-09-22
+us:ald,ALD,1985-10-30,2003-01-27
+us:amgn,AMGN,2020-08-31,
+us:amzn,AMZN,2024-02-26,
+us:axp,AXP,1982-08-30,
+us:ba,BA,1987-03-12,
+us:bac,BAC,2008-02-19,2013-09-23
+us:bs,BS,1928-10-01,1997-03-17
+us:c,C,1999-11-01,2009-06-08
+us:cat,CAT,1991-05-06,
+us:crm,CRM,2020-08-31,
+us:csco,CSCO,2009-06-08,
+us:cvx,CVX,1985-10-30,1999-11-01
+us:cvx,CVX,2008-02-19,
+us:dd,DD,1935-11-20,2019-04-02
+us:dis,DIS,1991-05-06,
+us:dow,DOW,2019-04-02,2024-11-08
+us:ek,EK,1930-07-18,2004-04-08
+us:ge,GE,1907-11-07,2018-06-26
+us:gm,GM,1925-08-31,2009-06-08
+us:alphabet,GOOGL,2026-06-29,
+us:gs,GS,2013-09-23,
+us:gt,GT,1930-07-18,1999-11-01
+us:hd,HD,1999-11-01,
+us:hon,HON,2003-01-27,2008-02-19
+us:hon,HON,2020-08-31,
+us:hpq,HPQ,1997-03-17,2013-09-23
+us:ibm,IBM,1979-06-29,
+us:intc,INTC,1999-11-01,2024-11-08
+us:ip,IP,1956-07-03,2004-04-08
+us:jnj,JNJ,1997-03-17,
+us:jpm,JPM,1991-05-06,
+us:ko,KO,1987-03-12,
+us:mcd,MCD,1985-10-30,
+us:mdlz,MDLZ,2008-09-22,2012-09-24
+us:mmm,MMM,1976-08-09,
+us:mo,MO,1985-10-30,2008-02-19
+us:mrk,MRK,1979-06-29,
+us:msft,MSFT,1999-11-01,
+us:nke,NKE,2013-09-23,
+us:nvda,NVDA,2024-11-08,
+us:pfe,PFE,2004-04-08,2020-08-31
+us:pg,PG,1932-05-26,
+us:rtx,RTX,1976-08-09,2020-08-31
+us:sears,S,1924-01-22,1999-11-01
+us:att,SBC,1999-11-01,2005-11-21
+us:shw,SHW,2024-11-08,
+us:att-corp,T,1991-05-06,2004-04-08
+us:att,T,2005-11-21,2015-03-19
+us:travelers-inc,TRV,1997-03-17,1999-11-01
+us:travelers,TRV,2009-06-08,
+us:tx,TX,1959-06-01,1997-03-17
+us:ucc,UCC,1928-10-01,1999-11-01
+us:unh,UNH,2012-09-24,
+us:v,V,2013-09-23,
+us:vz,VZ,2004-04-08,2026-06-29
+us:wba,WBA,2018-06-26,2024-02-26
+us:wmt,WMT,1997-03-17,
+us:wx,WX,1928-10-01,1997-03-17
+us:xom,XOM,1976-08-09,2020-08-31
+us:z,Z,1924-05-12,1997-03-17
