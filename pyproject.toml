@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "index-constitution"
-version = "2.0.1"
+version = "2.1.0"
 description = "Point-in-time and current constituents for major stock indices (CSI 300, CSI 500, S&P 500, NASDAQ-100, Dow 30), packaged as pandas DataFrames."
 readme = "README.md"
 requires-python = ">=3.9"
