@@ -25,7 +25,7 @@ us:adt,ADT,ADT,,common,NYSE,USD
 us:aee,AEE,Ameren,,common,NYSE,USD
 us:aeos,AEOS,American Eagle Outfitters,,common,,USD
 us:aep,AEP,American Electric Power,,common,NASDAQ,USD
-us:aes,AES,AES Corporation,,common,NYSE,USD
+us:aes,AES,AES Corporation,,common,,USD
 us:aet,AET,Aetna,,common,,USD
 us:afl,AFL,Aflac,,common,NYSE,USD
 us:allergan-inc,AGN,Allergan Inc.,,common,,USD
@@ -64,6 +64,7 @@ us:anet,ANET,Arista Networks,,common,NYSE,USD
 us:anf,ANF,Abercrombie & Fitch,,common,NYSE,USD
 us:anr,ANR,Alpha Natural Resources,,common,,USD
 us:anss,ANSS,Ansys,,common,,USD
+us:ant,ANT,"Anthropic, PBC",Class A,common,NASDAQ,USD
 us:aon,AON,Aon plc,,common,NYSE,USD
 us:aos,AOS,A. O. Smith,,common,NYSE,USD
 us:apa,APA,APA Corporation,,common,NASDAQ,USD
@@ -303,7 +304,6 @@ us:eog,EOG,EOG Resources,,common,NYSE,USD
 us:ep,EP,El Paso Corporation,,common,,USD
 us:epam,EPAM,EPAM Systems,,common,NYSE,USD
 us:eqix,EQIX,Equinix,,common,NASDAQ,USD
-us:eqr,EQR,Equity Residential,,common,NYSE,USD
 us:eqt,EQT,EQT Corporation,,common,NYSE,USD
 us:eric,ERIC,LM Ericsson,,common,NASDAQ,USD
 us:erie,ERIE,Erie Indemnity,,common,NASDAQ,USD
@@ -496,7 +496,7 @@ us:krft,KRFT,Kraft Foods,,common,,USD
 us:kse,KSE,KeySpan,,common,,USD
 us:kss,KSS,Kohl's,,common,NYSE,USD
 us:ksu,KSU,Kansas City Southern,,common,,USD
-us:kvue,KVUE,Kenvue,,common,NYSE,USD
+us:kvue,KVUE,Kenvue,,common,,USD
 us:l,L,Loews Corporation,,common,NYSE,USD
 us:lamr,LAMR,Lamar Advertising Company,,common,NASDAQ,USD
 us:liberty-global,LBTYA,Liberty Global,Class A,common,NASDAQ,USD
@@ -525,6 +525,7 @@ us:liberty-media,LMCA,Liberty Media,Series A,common,,USD
 us:liberty-media,LMCK,Liberty Media,Series C,common,,USD
 us:lmt,LMT,Lockheed Martin,,common,NYSE,USD
 us:lnc,LNC,Lincoln National Corporation,,common,NYSE,USD
+us:lng,LNG,"Cheniere Energy, Inc.",,common,NYSE,USD
 us:lnt,LNT,Alliant Energy,,common,NASDAQ,USD
 us:lo,LO,Lorillard Tobacco Company,,common,,USD
 us:logi,LOGI,Logitech,,common,NASDAQ,USD
@@ -554,6 +555,7 @@ us:mchp,MCHP,Microchip Technology,,common,NASDAQ,USD
 us:mck,MCK,McKesson Corporation,,common,NYSE,USD
 us:mco,MCO,Moody's Corporation,,common,NYSE,USD
 us:mdb,MDB,MongoDB,,common,NASDAQ,USD
+us:mdln,MDLN,Medline Inc.,Class A,common,NASDAQ,USD
 us:mdlz,MDLZ,Mondelez International,Class A,common,NASDAQ,USD
 us:mdp,MDP,Meredith Corp,,common,,USD
 us:mdt,MDT,Medtronic,,common,NYSE,USD
@@ -729,8 +731,10 @@ us:rimm,RIMM,Research in Motion,,common,,USD
 us:rivn,RIVN,Rivian Automotive,,common,NASDAQ,USD
 us:rjf,RJF,Raymond James Financial,,common,NYSE,USD
 us:rklb,RKLB,Rocket Lab Corporation,,common,NASDAQ,USD
+us:rkt,RKT,"Rocket Companies, Inc.",Class A,common,NYSE,USD
 us:rl,RL,Ralph Lauren Corporation,,common,NYSE,USD
 us:rmd,RMD,ResMed,,common,NYSE,USD
+us:roiv,ROIV,Roivant Sciences Ltd.,,common,NASDAQ,USD
 us:rok,ROK,Rockwell Automation,,common,NYSE,USD
 us:rol,ROL,"Rollins, Inc.",,common,NYSE,USD
 us:rop,ROP,Roper Technologies,,common,NASDAQ,USD
@@ -779,6 +783,7 @@ us:slm,SLM,SLM Corporation,,common,NASDAQ,USD
 us:slr,SLR,Solectron,,common,,USD
 us:smci,SMCI,Supermicro,,common,NASDAQ,USD
 us:sms,SMS,Shared Medical Systems,,common,,USD
+us:sn,SN,"SharkNinja, Inc.",,common,NYSE,USD
 us:sna,SNA,Snap-on,,common,NYSE,USD
 us:sndk,SNDK,Sandisk,,common,NASDAQ,USD
 us:sni,SNI,Scripps Networks Interactive,,common,,USD
@@ -823,7 +828,7 @@ us:tdg,TDG,TransDigm Group,,common,NYSE,USD
 us:tdy,TDY,Teledyne Technologies,,common,NYSE,USD
 us:te,TE,TECO Energy,,common,,USD
 us:team,TEAM,Atlassian,,common,NASDAQ,USD
-us:tech,TECH,Bio-Techne,,common,NASDAQ,USD
+us:tech,TECH,Bio-Techne,,common,,USD
 us:teg,TEG,Integrys Energy Group,,common,,USD
 us:tel,TEL,TE Connectivity,,common,NYSE,USD
 us:ter,TER,Teradyne,,common,NASDAQ,USD
@@ -896,6 +901,7 @@ us:vlo,VLO,Valero Energy,,common,NYSE,USD
 us:vlto,VLTO,Veralto,,common,NYSE,USD
 us:vmc,VMC,Vulcan Materials Company,,common,NYSE,USD
 us:vmed,VMED,Virgin Media,,common,,USD
+us:eqr,VMRK,Vivmark Residential,,common,NYSE,USD
 us:vno,VNO,Vornado Realty Trust,,common,NYSE,USD
 us:vnt,VNT,Vontier,,common,NYSE,USD
 us:vod,VOD,Vodafone,,common,NASDAQ,USD

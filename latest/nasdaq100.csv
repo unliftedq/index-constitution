@@ -7,11 +7,11 @@ us:adp,ADP,Automatic Data Processing,2008-12-22
 us:adsk,ADSK,Autodesk,2006-01-01
 us:aep,AEP,American Electric Power,2020-12-21
 us:alab,ALAB,"Astera Labs, Inc.",2026-06-22
-us:alny,ALNY,"Alnylam Pharmaceuticals, Inc.",2025-12-22
 us:amat,AMAT,Applied Materials,2006-01-01
 us:amd,AMD,Advanced Micro Devices,2018-12-24
 us:amgn,AMGN,Amgen,2006-01-01
 us:amzn,AMZN,Amazon,2006-01-01
+us:ant,ANT,"Anthropic, PBC",2026-12-21
 us:app,APP,AppLovin,2024-11-18
 us:arm,ARM,Arm Holdings,2024-06-24
 us:asml,ASML,ASML Holding,2017-12-18
@@ -26,13 +26,11 @@ us:comcast,CMCSA,Comcast,2006-01-01
 us:cost,COST,Costco,2006-01-01
 us:cprt,CPRT,Copart,2019-12-23
 us:crwd,CRWD,CrowdStrike,2021-08-26
-us:crwv,CRWV,"CoreWeave, Inc.",2026-06-22
 us:csco,CSCO,Cisco,2006-01-01
 us:csx,CSX,CSX Corporation,2016-02-16
 us:ctas,CTAS,Cintas,2016-12-19
 us:dash,DASH,DoorDash,2023-12-18
 us:ddog,DDOG,Datadog,2021-12-20
-us:dxcm,DXCM,Dexcom,2020-04-20
 us:exc,EXC,Exelon,2019-11-21
 us:fang,FANG,Diamondback Energy,2022-12-19
 us:fast,FAST,Fastenal,2006-01-01
@@ -40,8 +38,10 @@ us:fer,FER,Ferrovial,2025-12-22
 us:ftnt,FTNT,Fortinet,2021-12-20
 us:gehc,GEHC,GE HealthCare,2023-06-07
 us:gild,GILD,Gilead Sciences,2006-01-01
+us:gm,GM,General Motors,2026-12-21
 us:alphabet,GOOG,Alphabet Inc.,2014-04-03
 us:alphabet,GOOGL,Alphabet Inc.,2006-01-01
+us:hlt,HLT,Hilton Worldwide,2026-12-21
 us:hon,HON,Honeywell Technologies Inc.,2021-07-21
 us:hona,HONA,Honeywell Aerospace,2026-06-29
 us:idxx,IDXX,Idexx Laboratories,2017-03-20
@@ -49,13 +49,13 @@ us:intc,INTC,Intel,2006-01-01
 us:intu,INTU,Intuit,2006-01-01
 us:isrg,ISRG,Intuitive Surgical,2006-01-01
 us:kdp,KDP,Keurig Dr Pepper,2020-10-19
-us:khc,KHC,Kraft Heinz,2015-07-02
 us:klac,KLAC,KLA Corporation,2016-12-19
+us:kmb,KMB,Kimberly-Clark,2026-12-21
 us:lin,LIN,Linde,2024-03-18
 us:lite,LITE,Lumentum,2026-05-18
 us:lrcx,LRCX,Lam Research,2014-12-22
 us:mar,MAR,Marriott International,2013-11-18
-us:mchp,MCHP,Microchip Technology,2016-07-18
+us:mdln,MDLN,Medline Inc.,2026-12-21
 us:mdlz,MDLZ,Mondelez International,2006-01-01
 us:meli,MELI,"MercadoLibre, Inc.",2017-06-19
 us:meta,META,Meta Platforms,2012-12-12
@@ -70,7 +70,6 @@ us:nbis,NBIS,Nebius Group N.V.,2026-06-22
 us:nflx,NFLX,Netflix,2013-06-06
 us:nvda,NVDA,Nvidia,2006-01-01
 us:nxpi,NXPI,NXP Semiconductors,2018-11-05
-us:odfl,ODFL,Old Dominion,2022-01-24
 us:orly,ORLY,O'Reilly Automotive,2008-12-22
 us:panw,PANW,Palo Alto Networks,2021-12-20
 us:payx,PAYX,Paychex,2006-01-01

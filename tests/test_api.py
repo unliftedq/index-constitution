@@ -232,7 +232,8 @@ def test_cn_current_names_are_canonical():
 
     assert csi300.at["SH601006", "name"] == "大秦铁路"
     assert csi300.at["SH601211", "name"] == "国泰海通"
-    assert csi500.at["SH688347", "name"] == "华虹宏力"
+    assert csi300.at["SH688347", "name"] == "华虹宏力"
+    assert csi500.at["SZ300765", "name"] == "石药创新"
 
 
 def test_us_index_deletion_events():
@@ -322,10 +323,22 @@ def test_psky_to_skyd_canonicalization():
         ("sp500", "TTD", "P", "2026-09-21"),
         ("sp500", "BLDR", "ILMN", "2026-09-21"),
         ("sp500", "WBD", "TWLO", "2026-10-06"),
+        ("sp500", "KVUE", "OKTA", "2026-11-04"),
+        ("sp500", "AES", "SN", "2026-12-02"),
+        ("sp500", "TECH", "RKT", "2026-12-04"),
+        ("sp500", "ARE", "LNG", "2026-12-21"),
+        ("sp500", "MOS", "ROIV", "2026-12-21"),
         ("nasdaq100", "WBD", "MRNA", "2026-10-09"),
+        ("nasdaq100", "ALNY", "ANT", "2026-12-21"),
+        ("nasdaq100", "CRWV", "GM", "2026-12-21"),
+        ("nasdaq100", "DXCM", "HLT", "2026-12-21"),
+        ("nasdaq100", "MCHP", "KMB", "2026-12-21"),
+        ("nasdaq100", "ODFL", "MDLN", "2026-12-21"),
         ("csi300", "SH601059", "SZ002294", "2026-10-19"),
+        ("csi300", "SH600600", "SH688347", "2026-12-11"),
         ("csi500", "SH600363", "SZ301297", "2026-10-09"),
         ("csi500", "SH601198", "SH603083", "2026-10-19"),
+        ("csi500", "SH688347", "SH600600", "2026-12-11"),
     ],
 )
 def test_recent_membership_changes(index, removed, added, effective_date):
@@ -336,6 +349,19 @@ def test_recent_membership_changes(index, removed, added, effective_date):
     assert ic.is_member(index, removed, effective) is False
     assert ic.is_member(index, added, before) is False
     assert ic.is_member(index, added, effective) is True
+
+
+def test_kraft_heinz_listing_transfer_only_ends_nasdaq_membership():
+    assert ic.is_member("nasdaq100", "KHC", "2026-09-13")
+    assert not ic.is_member("nasdaq100", "KHC", "2026-09-14")
+    assert ic.is_member("sp500", "KHC", "2026-09-14")
+    assert ic.symbol_status("nasdaq100", "KHC")["reason"] == "historical_only"
+
+
+def test_vivmark_preserves_equity_residential_membership():
+    assert ic.resolve_symbol("EQR", index="sp500") == "VMRK"
+    assert ic.is_member("sp500", "VMRK", "2001-12-03")
+    assert ic.symbol_status("sp500", "AVB")["reason"] == "deleted"
 
 
 def test_vylor_spinoff_temporary_membership():
@@ -384,7 +410,7 @@ def test_lianchuang_name_change_preserves_symbol():
         ("csi300", 300),
         ("csi500", 500),
         ("sp500", 503),
-        ("nasdaq100", 102),
+        ("nasdaq100", 101),
         ("dow30", 30),
     ],
 )

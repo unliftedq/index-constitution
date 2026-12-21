@@ -13,7 +13,6 @@ us:adp,ADP,Automatic Data Processing,1981-03-31
 us:adsk,ADSK,Autodesk,1989-12-01
 us:aee,AEE,Ameren,1991-09-19
 us:aep,AEP,American Electric Power,1957-03-04
-us:aes,AES,AES Corporation,1998-10-02
 us:afl,AFL,Aflac,1999-05-28
 us:aig,AIG,American International Group,1980-03-31
 us:aiz,AIZ,Assurant,2007-04-10
@@ -40,7 +39,6 @@ us:aph,APH,Amphenol,2008-09-30
 us:apo,APO,Apollo Global Management,2024-12-23
 us:app,APP,AppLovin,2025-09-22
 us:aptv,APTV,Aptiv,2012-12-21
-us:are,ARE,Alexandria Real Estate Equities,2017-03-20
 us:ares,ARES,Ares Management,2025-12-11
 us:ato,ATO,Atmos Energy,2019-02-15
 us:avgo,AVGO,Broadcom,2014-05-08
@@ -161,7 +159,6 @@ us:eme,EME,Emcor,2025-09-22
 us:emr,EMR,Emerson Electric,1965-03-31
 us:eog,EOG,EOG Resources,2000-11-02
 us:eqix,EQIX,Equinix,2015-03-20
-us:eqr,EQR,Equity Residential,2001-12-03
 us:eqt,EQT,EQT Corporation,2022-10-03
 us:erie,ERIE,Erie Indemnity,2024-09-23
 us:es,ES,Eversource Energy,2009-07-24
@@ -273,7 +270,6 @@ us:kmb,KMB,Kimberly-Clark,1957-03-04
 us:kmi,KMI,Kinder Morgan,2012-05-25
 us:ko,KO,The Coca-Cola Company,1957-03-04
 us:kr,KR,Kroger,1957-03-04
-us:kvue,KVUE,Kenvue,2023-08-25
 us:l,L,Loews Corporation,1995-05-31
 us:ldos,LDOS,Leidos,2019-08-09
 us:len,LEN,Lennar,2005-10-04
@@ -284,6 +280,7 @@ us:lin,LIN,Linde,1992-07-01
 us:lite,LITE,Lumentum,2026-03-23
 us:lly,LLY,Lilly (Eli),1970-12-31
 us:lmt,LMT,Lockheed Martin,1957-03-04
+us:lng,LNG,"Cheniere Energy, Inc.",2026-12-21
 us:lnt,LNT,Alliant Energy,2016-07-01
 us:low,LOW,Lowe's,1984-02-29
 us:lrcx,LRCX,Lam Research,2012-06-29
@@ -310,7 +307,6 @@ us:mlm,MLM,Martin Marietta Materials,2014-07-02
 us:mmm,MMM,3M,1957-03-04
 us:mnst,MNST,Monster Beverage,2012-06-28
 us:mo,MO,Altria,1957-03-04
-us:mos,MOS,The Mosaic Company,2011-09-26
 us:mpc,MPC,Marathon Petroleum,2011-07-01
 us:mpwr,MPWR,Monolithic Power Systems,2021-02-12
 us:mrk,MRK,Merck & Co.,1957-03-04
@@ -347,6 +343,7 @@ us:nxpi,NXPI,NXP Semiconductors,2021-03-22
 us:o,O,Realty Income,2015-04-07
 us:odfl,ODFL,Old Dominion,2019-12-09
 us:oke,OKE,Oneok,2010-03-15
+us:okta,OKTA,Okta,2026-11-04
 us:omc,OMC,Omnicom Group,1997-12-31
 us:on,ON,ON Semiconductor,2022-06-21
 us:orcl,ORCL,Oracle Corporation,1989-08-31
@@ -390,8 +387,10 @@ us:reg,REG,Regency Centers,2017-03-02
 us:regn,REGN,Regeneron Pharmaceuticals,2013-05-01
 us:rf,RF,Regions Financial Corporation,1998-08-28
 us:rjf,RJF,Raymond James Financial,2017-03-20
+us:rkt,RKT,"Rocket Companies, Inc.",2026-12-04
 us:rl,RL,Ralph Lauren Corporation,2007-02-02
 us:rmd,RMD,ResMed,2017-07-26
+us:roiv,ROIV,Roivant Sciences Ltd.,2026-12-21
 us:rok,ROK,Rockwell Automation,2000-03-12
 us:rol,ROL,"Rollins, Inc.",2018-10-01
 us:rop,ROP,Roper Technologies,2009-12-23
@@ -407,6 +406,7 @@ us:sjm,SJM,The J.M. Smucker Company,2008-11-06
 us:skyd,SKYD,Skydance Corporation,1994-09-30
 us:slb,SLB,Schlumberger,1957-03-04
 us:smci,SMCI,Supermicro,2024-03-18
+us:sn,SN,"SharkNinja, Inc.",2026-12-02
 us:sna,SNA,Snap-on,1982-09-30
 us:sndk,SNDK,Sandisk,2025-11-28
 us:snps,SNPS,Synopsys,2017-03-16
@@ -429,7 +429,6 @@ us:syy,SYY,Sysco,1986-12-31
 us:att,T,AT&T,2005-12-01
 us:tdg,TDG,TransDigm Group,2016-06-03
 us:tdy,TDY,Teledyne Technologies,2020-06-22
-us:tech,TECH,Bio-Techne,2021-08-30
 us:tel,TEL,TE Connectivity,2011-10-17
 us:ter,TER,Teradyne,2020-09-21
 us:tfc,TFC,Truist Financial,1997-12-04
@@ -469,6 +468,7 @@ us:vici,VICI,Vici Properties,2022-06-08
 us:vlo,VLO,Valero Energy,2002-12-20
 us:vlto,VLTO,Veralto,2023-10-02
 us:vmc,VMC,Vulcan Materials Company,1999-06-30
+us:eqr,VMRK,Vivmark Residential,2001-12-03
 us:vrsk,VRSK,Verisk Analytics,2015-10-08
 us:vrsn,VRSN,Verisign,2006-02-01
 us:vrt,VRT,Vertiv,2026-03-23

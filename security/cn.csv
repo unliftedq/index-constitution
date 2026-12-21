@@ -462,6 +462,7 @@ cn:601111,SH601111,中国国航,,a_share,SSE,CNY
 cn:601112,SH601112,振石股份,,a_share,SSE,CNY
 cn:601117,SH601117,中国化学,,a_share,SSE,CNY
 cn:601118,SH601118,海南橡胶,,a_share,SSE,CNY
+cn:601126,SH601126,四方股份,,a_share,SSE,CNY
 cn:601127,SH601127,赛力斯,,a_share,SSE,CNY
 cn:601128,SH601128,常熟银行,,a_share,SSE,CNY
 cn:601136,SH601136,首创证券,,a_share,SSE,CNY
@@ -480,6 +481,7 @@ cn:601186,SH601186,中国铁建,,a_share,SSE,CNY
 cn:601187,SH601187,厦门银行,,a_share,SSE,CNY
 cn:601198,SH601198,东兴证券,,a_share,SSE,CNY
 cn:601200,SH601200,上海环境,,a_share,SSE,CNY
+cn:601208,SH601208,东材科技,,a_share,SSE,CNY
 cn:601211,SH601211,国泰海通,,a_share,SSE,CNY
 cn:601212,SH601212,白银有色,,a_share,SSE,CNY
 cn:601216,SH601216,君正集团,,a_share,SSE,CNY
@@ -619,6 +621,7 @@ cn:603256,SH603256,宏和科技,,a_share,SSE,CNY
 cn:603259,SH603259,药明康德,,a_share,SSE,CNY
 cn:603260,SH603260,合盛硅业,,a_share,SSE,CNY
 cn:603267,SH603267,鸿远电子,,a_share,SSE,CNY
+cn:603268,SH603268,恒力重工,,a_share,SSE,CNY
 cn:603288,SH603288,海天味业,,a_share,SSE,CNY
 cn:603290,SH603290,斯达半导,,a_share,SSE,CNY
 cn:603296,SH603296,华勤技术,,a_share,SSE,CNY
@@ -705,6 +708,7 @@ cn:688036,SH688036,传音控股,,a_share,SSE,CNY
 cn:688037,SH688037,芯源微,,a_share,SSE,CNY
 cn:688041,SH688041,海光信息,,a_share,SSE,CNY
 cn:688047,SH688047,龙芯中科,,a_share,SSE,CNY
+cn:688048,SH688048,长光华芯,,a_share,SSE,CNY
 cn:688052,SH688052,纳芯微,,a_share,SSE,CNY
 cn:688063,SH688063,派能科技,,a_share,SSE,CNY
 cn:688065,SH688065,凯赛生物,,a_share,SSE,CNY
@@ -720,7 +724,9 @@ cn:688114,SH688114,华大智造,,a_share,SSE,CNY
 cn:688116,SH688116,天奈科技,,a_share,SSE,CNY
 cn:688120,SH688120,华海清科,,a_share,SSE,CNY
 cn:688122,SH688122,西部超导,,a_share,SSE,CNY
-cn:688126,SH688126,沪硅产业-U,,a_share,SSE,CNY
+cn:688126,SH688126,沪硅产业,,a_share,SSE,CNY
+cn:688141,SH688141,杰华特,,a_share,SSE,CNY
+cn:688147,SH688147,微导纳米,,a_share,SSE,CNY
 cn:688153,SH688153,唯捷创芯,,a_share,SSE,CNY
 cn:688166,SH688166,博瑞医药,,a_share,SSE,CNY
 cn:688169,SH688169,石头科技,,a_share,SSE,CNY
@@ -740,7 +746,7 @@ cn:688234,SH688234,天岳先进,,a_share,SSE,CNY
 cn:688235,SH688235,百济神州,,a_share,SSE,CNY
 cn:688248,SH688248,南网科技,,a_share,SSE,CNY
 cn:688249,SH688249,晶合集成,,a_share,SSE,CNY
-cn:688256,SH688256,寒武纪-U,,a_share,SSE,CNY
+cn:688256,SH688256,寒武纪,,a_share,SSE,CNY
 cn:688266,SH688266,泽璟制药,,a_share,SSE,CNY
 cn:688271,SH688271,联影医疗,,a_share,SSE,CNY
 cn:688276,SH688276,百克生物,,a_share,SSE,CNY
@@ -768,19 +774,23 @@ cn:688385,SH688385,复旦微电,,a_share,SSE,CNY
 cn:688387,SH688387,信科移动,,a_share,SSE,CNY
 cn:688390,SH688390,固德威,,a_share,SSE,CNY
 cn:688396,SH688396,华润微,,a_share,SSE,CNY
+cn:688409,SH688409,富创精密,,a_share,SSE,CNY
 cn:688411,SH688411,海博思创,,a_share,SSE,CNY
 cn:688425,SH688425,铁建重工,,a_share,SSE,CNY
+cn:688433,SH688433,华曙高科,,a_share,SSE,CNY
 cn:688469,SH688469,芯联集成,,a_share,SSE,CNY
 cn:688472,SH688472,阿特斯,,a_share,SSE,CNY
 cn:688475,SH688475,萤石网络,,a_share,SSE,CNY
 cn:688498,SH688498,源杰科技,,a_share,SSE,CNY
 cn:688506,SH688506,百利天恒,,a_share,SSE,CNY
 cn:688516,SH688516,奥特维,,a_share,SSE,CNY
+cn:688519,SH688519,南亚新材,,a_share,SSE,CNY
 cn:688520,SH688520,神州细胞,,a_share,SSE,CNY
 cn:688521,SH688521,芯原股份,,a_share,SSE,CNY
 cn:688525,SH688525,佰维存储,,a_share,SSE,CNY
 cn:688536,SH688536,思瑞浦,,a_share,SSE,CNY
 cn:688538,SH688538,和辉光电,,a_share,SSE,CNY
+cn:688548,SH688548,广钢气体,,a_share,SSE,CNY
 cn:688561,SH688561,奇安信,,a_share,SSE,CNY
 cn:688563,SH688563,航材股份,,a_share,SSE,CNY
 cn:688567,SH688567,孚能科技,,a_share,SSE,CNY
@@ -791,7 +801,9 @@ cn:688599,SH688599,天合光能,,a_share,SSE,CNY
 cn:688608,SH688608,恒玄科技,,a_share,SSE,CNY
 cn:688615,SH688615,合合信息,,a_share,SSE,CNY
 cn:688617,SH688617,惠泰医疗,,a_share,SSE,CNY
+cn:688627,SH688627,精智达,,a_share,SSE,CNY
 cn:688629,SH688629,华丰科技,,a_share,SSE,CNY
+cn:688630,SH688630,芯碁微装,,a_share,SSE,CNY
 cn:688676,SH688676,金盘科技,,a_share,SSE,CNY
 cn:688690,SH688690,纳微科技,,a_share,SSE,CNY
 cn:688692,SH688692,达梦数据,,a_share,SSE,CNY
@@ -799,10 +811,13 @@ cn:688702,SH688702,盛科通信,,a_share,SSE,CNY
 cn:688708,SH688708,佳驰科技,,a_share,SSE,CNY
 cn:688709,SH688709,成都华微,,a_share,SSE,CNY
 cn:688728,SH688728,格科微,,a_share,SSE,CNY
+cn:688729,SH688729,屹唐股份,,a_share,SSE,CNY
+cn:688766,SH688766,普冉股份,,a_share,SSE,CNY
 cn:688772,SH688772,珠海冠宇,,a_share,SSE,CNY
 cn:688777,SH688777,中控技术,,a_share,SSE,CNY
 cn:688778,SH688778,厦钨新能,,a_share,SSE,CNY
 cn:688779,SH688779,五矿新能,,a_share,SSE,CNY
+cn:688783,SH688783,西安奕材,,a_share,SSE,CNY
 cn:688819,SH688819,天能股份,,a_share,SSE,CNY
 cn:688981,SH688981,中芯国际,,a_share,SSE,CNY
 cn:689009,SH689009,九号公司,,a_share,SSE,CNY
@@ -934,6 +949,7 @@ cn:000682,SZ000682,东方电子,,a_share,SZSE,CNY
 cn:000683,SZ000683,博源化工,,a_share,SZSE,CNY
 cn:000685,SZ000685,中山公用,,a_share,SZSE,CNY
 cn:000686,SZ000686,东北证券,,a_share,SZSE,CNY
+cn:000688,SZ000688,国城矿业,,a_share,SZSE,CNY
 cn:000690,SZ000690,宝新能源,,a_share,SZSE,CNY
 cn:000698,SZ000698,沈阳化工,,a_share,SZSE,CNY
 cn:000703,SZ000703,恒逸石化,,a_share,SZSE,CNY
@@ -1046,6 +1062,8 @@ cn:001203,SZ001203,大中矿业,,a_share,SZSE,CNY
 cn:001213,SZ001213,中铁特货,,a_share,SZSE,CNY
 cn:001221,SZ001221,悍高集团,,a_share,SZSE,CNY
 cn:001227,SZ001227,兰州银行,,a_share,SZSE,CNY
+cn:001248,SZ001248,华润新能源,,a_share,SZSE,CNY
+cn:001257,SZ001257,盛龙股份,,a_share,SZSE,CNY
 cn:001280,SZ001280,中国铀业,,a_share,SZSE,CNY
 cn:001286,SZ001286,陕西能源,,a_share,SZSE,CNY
 cn:001289,SZ001289,龙源电力,,a_share,SZSE,CNY
@@ -1053,6 +1071,7 @@ cn:001309,SZ001309,德明利,,a_share,SZSE,CNY
 cn:001386,SZ001386,马可波罗,,a_share,SZSE,CNY
 cn:001389,SZ001389,广合科技,,a_share,SZSE,CNY
 cn:001391,SZ001391,国货航,,a_share,SZSE,CNY
+cn:001399,SZ001399,惠科股份,,a_share,SZSE,CNY
 cn:001696,SZ001696,宗申动力,,a_share,SZSE,CNY
 cn:001872,SZ001872,招商港口,,a_share,SZSE,CNY
 cn:001914,SZ001914,招商积余,,a_share,SZSE,CNY
@@ -1173,6 +1192,7 @@ cn:002372,SZ002372,伟星新材,,a_share,SZSE,CNY
 cn:002373,SZ002373,千方科技,,a_share,SZSE,CNY
 cn:002375,SZ002375,亚厦股份,,a_share,SZSE,CNY
 cn:002378,SZ002378,章源钨业,,a_share,SZSE,CNY
+cn:002379,SZ002379,宏桥控股,,a_share,SZSE,CNY
 cn:002382,SZ002382,蓝帆医疗,,a_share,SZSE,CNY
 cn:002384,SZ002384,东山精密,,a_share,SZSE,CNY
 cn:002385,SZ002385,大北农,,a_share,SZSE,CNY
@@ -1196,6 +1216,7 @@ cn:002422,SZ002422,科伦药业,,a_share,SZSE,CNY
 cn:002423,SZ002423,中粮资本,,a_share,SZSE,CNY
 cn:002424,SZ002424,贵州百灵,,a_share,SZSE,CNY
 cn:002426,SZ002426,胜利精密,,a_share,SZSE,CNY
+cn:002428,SZ002428,云南锗业,,a_share,SZSE,CNY
 cn:002429,SZ002429,兆驰股份,,a_share,SZSE,CNY
 cn:002430,SZ002430,杭氧股份,,a_share,SZSE,CNY
 cn:002431,SZ002431,棕榈园林,,a_share,SZSE,CNY
@@ -1218,6 +1239,7 @@ cn:002468,SZ002468,申通快递,,a_share,SZSE,CNY
 cn:002470,SZ002470,金正大,,a_share,SZSE,CNY
 cn:002472,SZ002472,双环传动,,a_share,SZSE,CNY
 cn:002475,SZ002475,立讯精密,,a_share,SZSE,CNY
+cn:002484,SZ002484,江海股份,,a_share,SZSE,CNY
 cn:002487,SZ002487,大金重工,,a_share,SZSE,CNY
 cn:002493,SZ002493,荣盛石化,,a_share,SZSE,CNY
 cn:002497,SZ002497,雅化集团,,a_share,SZSE,CNY
@@ -1254,6 +1276,7 @@ cn:002608,SZ002608,江苏国信,,a_share,SZSE,CNY
 cn:002624,SZ002624,完美世界,,a_share,SZSE,CNY
 cn:002625,SZ002625,光启技术,,a_share,SZSE,CNY
 cn:002635,SZ002635,安洁科技,,a_share,SZSE,CNY
+cn:002636,SZ002636,金安国纪,,a_share,SZSE,CNY
 cn:002640,SZ002640,*ST跨境,,a_share,SZSE,CNY
 cn:002648,SZ002648,卫星化学,,a_share,SZSE,CNY
 cn:002653,SZ002653,海思科,,a_share,SZSE,CNY
@@ -1412,6 +1435,7 @@ cn:300628,SZ300628,亿联网络,,a_share,SZSE,CNY
 cn:300630,SZ300630,普利制药,,a_share,SZSE,CNY
 cn:300661,SZ300661,圣邦股份,,a_share,SZSE,CNY
 cn:300666,SZ300666,江丰电子,,a_share,SZSE,CNY
+cn:300672,SZ300672,国科微,,a_share,SZSE,CNY
 cn:300676,SZ300676,华大基因,,a_share,SZSE,CNY
 cn:300677,SZ300677,英科医疗,,a_share,SZSE,CNY
 cn:300679,SZ300679,电连技术,,a_share,SZSE,CNY
@@ -1428,7 +1452,7 @@ cn:300757,SZ300757,罗博特科,,a_share,SZSE,CNY
 cn:300759,SZ300759,康龙化成,,a_share,SZSE,CNY
 cn:300760,SZ300760,迈瑞医疗,,a_share,SZSE,CNY
 cn:300763,SZ300763,锦浪科技,,a_share,SZSE,CNY
-cn:300765,SZ300765,新诺威,,a_share,SZSE,CNY
+cn:300765,SZ300765,石药创新,,a_share,SZSE,CNY
 cn:300769,SZ300769,德方纳米,,a_share,SZSE,CNY
 cn:300776,SZ300776,帝尔激光,,a_share,SZSE,CNY
 cn:300782,SZ300782,卓胜微,,a_share,SZSE,CNY
@@ -1459,6 +1483,7 @@ cn:301308,SZ301308,江波龙,,a_share,SZSE,CNY
 cn:301358,SZ301358,湖南裕能,,a_share,SZSE,CNY
 cn:301377,SZ301377,鼎泰高科,,a_share,SZSE,CNY
 cn:301498,SZ301498,乖宝宠物,,a_share,SZSE,CNY
+cn:301511,SZ301511,德福科技,,a_share,SZSE,CNY
 cn:301526,SZ301526,国际复材,,a_share,SZSE,CNY
 cn:301536,SZ301536,星宸科技,,a_share,SZSE,CNY
 cn:301606,SZ301606,绿联科技,,a_share,SZSE,CNY
