@@ -47,6 +47,7 @@ event_date,event_type,old_symbol,new_symbol,old_name,new_name,source_url,notes
 2022-12-09,index_deletion,SH600823,,*ST世茂,,https://www.sse.com.cn/assortment/stock/list/delisting/,最后一次从中证500调出日期为2022-12-09；该股于2024-06-14从上交所终止上市，代码不再可查询。
 2022-12-09,index_deletion,SZ000671,,ST阳光城,,https://www.szse.cn/market/stock/suspend/index.html,最后一次从中证500调出日期为2022-12-09；该股于2023-08-16从深交所终止上市，代码不再可查询。
 2023-03-17,merger,SZ002013,SH600372,中航机电,中航机载,https://www.szse.cn/market/stock/suspend/index.html,中航机电被中航电子吸收合并并由中航机载承接。
+2023-04-12,name_change,SH688126,,沪硅产业-U,沪硅产业,https://www.yicaiglobal.com/bulletin/300000011371807188,首次实现盈利后取消股票特别标识U，证券代码不变。
 2023-06-09,index_deletion,SZ000540,,*ST中天,,https://www.szse.cn/market/stock/suspend/index.html,最后一次从中证500调出日期为2023-06-09；该股于2023-06-30从深交所终止上市，代码不再可查询。
 2023-06-09,index_deletion,SZ000961,,ST中南,,https://www.szse.cn/market/stock/suspend/index.html,最后一次从中证500调出日期为2023-06-09；该股于2024-07-11从深交所终止上市，代码不再可查询。
 2023-06-09,index_deletion,SZ002002,,ST鸿达,,https://www.szse.cn/market/stock/suspend/index.html,最后一次从中证500调出日期为2023-06-09；该股于2024-03-18从深交所终止上市，代码不再可查询。
@@ -57,6 +58,8 @@ event_date,event_type,old_symbol,new_symbol,old_name,new_name,source_url,notes
 2025-03-04,merger,SH600837,SH601211,海通证券,国泰海通,https://zh.wikipedia.org/wiki/海通证券,海通证券被国泰君安吸收合并并更名为国泰海通，SH600837于2025-03-04终止上市。
 2025-06-13,index_deletion,SH603056,,德邦股份,,https://www.sse.com.cn/assortment/stock/list/delisting/,最后一次从中证500调出日期为2025-06-13；该股于2026-03-31从上交所终止上市，代码不再可查询。
 2025-08-04,merger,SH601989,SH600150,中国重工,中国船舶,https://zh.wikipedia.org/wiki/中国船舶工业,中国重工被中国船舶换股吸收合并，SH601989于2025-08-04终止上市。
+2026-03-16,name_change,SH688256,,寒武纪-U,寒武纪,https://static.cninfo.com.cn/finalpage/2026-03-13/1225007364.PDF,首次实现盈利后取消股票特别标识U，证券代码不变。
+2026-06-17,name_change,SZ300765,,新诺威,石药创新,https://static.cninfo.com.cn/finalpage/2026-06-16/1225373287.PDF,证券简称变更，公司名称及证券代码不变。
 2026-09-30,name_change,SH600363,,联创光电,ST联光,https://data.eastmoney.com/notices/detail/600363/AN202609281829958053.html,实施其他风险警示后证券简称变更；证券代码不变。
 2026-10-19,merger,SH601059,SH601995,信达证券,中金公司,https://www.sse.com.cn/disclosure/announcement/listing/stock/c/c_20261012_10834561.shtml,信达证券被中金公司换股吸收合并；上交所公告所载终止上市日期为2026-10-19。
 2026-10-19,merger,SH601198,SH601995,东兴证券,中金公司,https://www.sse.com.cn/disclosure/announcement/listing/stock/c/c_20261012_10834560.shtml,东兴证券被中金公司换股吸收合并；上交所公告所载终止上市日期为2026-10-19。
